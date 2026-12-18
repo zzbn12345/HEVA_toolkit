@@ -33,6 +33,17 @@ Documents processed with the HEVA app also have a `document_id` such as `HEVA-2A
 `document_id` is empty for sources that didn't go through the HEVA app; these are identified by their
 `source` name. Each collection's social media posts count as one source.
 
+`narrator` says who speaks in a source: an **authority** (nomination files, plans, reports, charters and
+other policy documents), an **expert** (academic literature, ICOMOS advisory evaluations, architects,
+historians and heritage professionals), the **public** (social media posts, online reviews, consultation
+feedback, residents and users) or the **press** (newspaper articles). It follows the speaker rather than
+the kind of document, so an interview with a government official is narrated by an authority. Two
+documents hold several narrators and are marked `mixed`: the Willemstad interview appendix
+(`HEVA-D75525B90B77`, 15 interviews) and the Stone Town appendix (`HEVA-22A9BD5782A8`, interviews and
+quotations from the nomination file, the ICOMOS evaluation and the World Heritage Committee decision).
+[`narrators.csv`](narrators.csv) gives the narrator of each of their sentences, with the speaker or the
+quoted document, taken from the page and section of the source each sentence comes from.
+
 ## 2. Files
 
 | File | Content | Units |
@@ -40,7 +51,7 @@ Documents processed with the HEVA app also have a `document_id` such as `HEVA-2A
 | `structured/2_A_2025_Mastermind.xlsx` | V&D Amsterdam (Atlas.ti quotations in table form) | 301 |
 | `structured/excels combined dataset.xlsx` | Yazd, Shanghai, Official Charters and Singapore | 5,006 |
 | `heva/<collection>/` | HEVA Data Packages of Willemstad, Galle and Stone Town | 1,017 |
-| `collections.csv`, `documents.csv` | The reference tables above | |
+| `collections.csv`, `documents.csv`, `narrators.csv` | The reference tables above | |
 
 **Spreadsheets: 52 columns, one text unit per row.**
 

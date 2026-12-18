@@ -1,0 +1,748 @@
+collection,document_id,sentence_id,page,speaker,narrator
+3_P_2011_AS,HEVA-D75525B90B77,1,1,interview 1: heritage property developer,expert
+3_P_2011_AS,HEVA-D75525B90B77,2,1,interview 1: heritage property developer,expert
+3_P_2011_AS,HEVA-D75525B90B77,3,1,interview 1: heritage property developer,expert
+3_P_2011_AS,HEVA-D75525B90B77,4,1,interview 1: heritage property developer,expert
+3_P_2011_AS,HEVA-D75525B90B77,5,1,interview 1: heritage property developer,expert
+3_P_2011_AS,HEVA-D75525B90B77,6,1,interview 1: heritage property developer,expert
+3_P_2011_AS,HEVA-D75525B90B77,7,2,interview 1: heritage property developer,expert
+3_P_2011_AS,HEVA-D75525B90B77,8,2,interview 1: heritage property developer,expert
+3_P_2011_AS,HEVA-D75525B90B77,9,2,interview 1: heritage property developer,expert
+3_P_2011_AS,HEVA-D75525B90B77,10,2,interview 1: heritage property developer,expert
+3_P_2011_AS,HEVA-D75525B90B77,11,2,interview 1: heritage property developer,expert
+3_P_2011_AS,HEVA-D75525B90B77,12,2,interview 1: heritage property developer,expert
+3_P_2011_AS,HEVA-D75525B90B77,13,2,interview 1: heritage property developer,expert
+3_P_2011_AS,HEVA-D75525B90B77,14,2,interview 1: heritage property developer,expert
+3_P_2011_AS,HEVA-D75525B90B77,15,2,interview 1: heritage property developer,expert
+3_P_2011_AS,HEVA-D75525B90B77,16,2,interview 1: heritage property developer,expert
+3_P_2011_AS,HEVA-D75525B90B77,17,2,interview 1: heritage property developer,expert
+3_P_2011_AS,HEVA-D75525B90B77,18,2,interview 1: heritage property developer,expert
+3_P_2011_AS,HEVA-D75525B90B77,19,3,interview 2: heritage foundation director,expert
+3_P_2011_AS,HEVA-D75525B90B77,20,3,interview 2: heritage foundation director,expert
+3_P_2011_AS,HEVA-D75525B90B77,21,3,interview 2: heritage foundation director,expert
+3_P_2011_AS,HEVA-D75525B90B77,22,3,interview 2: heritage foundation director,expert
+3_P_2011_AS,HEVA-D75525B90B77,23,3,interview 2: heritage foundation director,expert
+3_P_2011_AS,HEVA-D75525B90B77,24,3,interview 2: heritage foundation director,expert
+3_P_2011_AS,HEVA-D75525B90B77,25,3,interview 2: heritage foundation director,expert
+3_P_2011_AS,HEVA-D75525B90B77,26,3,interview 2: heritage foundation director,expert
+3_P_2011_AS,HEVA-D75525B90B77,27,3,interview 2: heritage foundation director,expert
+3_P_2011_AS,HEVA-D75525B90B77,28,3,interview 2: heritage foundation director,expert
+3_P_2011_AS,HEVA-D75525B90B77,29,3,interview 2: heritage foundation director,expert
+3_P_2011_AS,HEVA-D75525B90B77,32,4,interview 2: heritage foundation director,expert
+3_P_2011_AS,HEVA-D75525B90B77,33,4,interview 2: heritage foundation director,expert
+3_P_2011_AS,HEVA-D75525B90B77,34,4,interview 2: heritage foundation director,expert
+3_P_2011_AS,HEVA-D75525B90B77,35,4,interview 2: heritage foundation director,expert
+3_P_2011_AS,HEVA-D75525B90B77,36,4,interview 2: heritage foundation director,expert
+3_P_2011_AS,HEVA-D75525B90B77,37,4,interview 2: heritage foundation director,expert
+3_P_2011_AS,HEVA-D75525B90B77,38,4,interview 2: heritage foundation director,expert
+3_P_2011_AS,HEVA-D75525B90B77,39,4,interview 2: heritage foundation director,expert
+3_P_2011_AS,HEVA-D75525B90B77,40,4,interview 2: heritage foundation director,expert
+3_P_2011_AS,HEVA-D75525B90B77,41,4,interview 2: heritage foundation director,expert
+3_P_2011_AS,HEVA-D75525B90B77,42,4,interview 2: heritage foundation director,expert
+3_P_2011_AS,HEVA-D75525B90B77,43,4,interview 2: heritage foundation director,expert
+3_P_2011_AS,HEVA-D75525B90B77,44,4,interview 2: heritage foundation director,expert
+3_P_2011_AS,HEVA-D75525B90B77,45,4,interview 2: heritage foundation director,expert
+3_P_2011_AS,HEVA-D75525B90B77,46,4,interview 2: heritage foundation director,expert
+3_P_2011_AS,HEVA-D75525B90B77,47,4,interview 2: heritage foundation director,expert
+3_P_2011_AS,HEVA-D75525B90B77,48,4,interview 2: heritage foundation director,expert
+3_P_2011_AS,HEVA-D75525B90B77,49,5,"interview 3: government official, planning department",authority
+3_P_2011_AS,HEVA-D75525B90B77,50,5,"interview 3: government official, planning department",authority
+3_P_2011_AS,HEVA-D75525B90B77,51,5,"interview 3: government official, planning department",authority
+3_P_2011_AS,HEVA-D75525B90B77,52,5,"interview 3: government official, planning department",authority
+3_P_2011_AS,HEVA-D75525B90B77,53,5,"interview 3: government official, planning department",authority
+3_P_2011_AS,HEVA-D75525B90B77,54,5,"interview 3: government official, planning department",authority
+3_P_2011_AS,HEVA-D75525B90B77,55,5,"interview 3: government official, planning department",authority
+3_P_2011_AS,HEVA-D75525B90B77,56,5,"interview 3: government official, planning department",authority
+3_P_2011_AS,HEVA-D75525B90B77,57,5,"interview 3: government official, planning department",authority
+3_P_2011_AS,HEVA-D75525B90B77,58,5,"interview 3: government official, planning department",authority
+3_P_2011_AS,HEVA-D75525B90B77,59,5,"interview 3: government official, planning department",authority
+3_P_2011_AS,HEVA-D75525B90B77,60,5,"interview 3: government official, planning department",authority
+3_P_2011_AS,HEVA-D75525B90B77,61,5,"interview 3: government official, planning department",authority
+3_P_2011_AS,HEVA-D75525B90B77,62,5,"interview 3: government official, planning department",authority
+3_P_2011_AS,HEVA-D75525B90B77,63,5,"interview 3: government official, planning department",authority
+3_P_2011_AS,HEVA-D75525B90B77,64,5,"interview 3: government official, planning department",authority
+3_P_2011_AS,HEVA-D75525B90B77,65,5,"interview 3: government official, planning department",authority
+3_P_2011_AS,HEVA-D75525B90B77,66,5,"interview 3: government official, planning department",authority
+3_P_2011_AS,HEVA-D75525B90B77,67,5,"interview 3: government official, planning department",authority
+3_P_2011_AS,HEVA-D75525B90B77,68,5,"interview 3: government official, planning department",authority
+3_P_2011_AS,HEVA-D75525B90B77,69,5,"interview 3: government official, planning department",authority
+3_P_2011_AS,HEVA-D75525B90B77,70,5,"interview 3: government official, planning department",authority
+3_P_2011_AS,HEVA-D75525B90B77,71,5,"interview 3: government official, planning department",authority
+3_P_2011_AS,HEVA-D75525B90B77,72,5,"interview 3: government official, planning department",authority
+3_P_2011_AS,HEVA-D75525B90B77,73,5,"interview 3: government official, planning department",authority
+3_P_2011_AS,HEVA-D75525B90B77,74,6,"interview 3: government official, planning department",authority
+3_P_2011_AS,HEVA-D75525B90B77,75,6,"interview 3: government official, planning department",authority
+3_P_2011_AS,HEVA-D75525B90B77,76,6,"interview 3: government official, planning department",authority
+3_P_2011_AS,HEVA-D75525B90B77,77,6,"interview 3: government official, planning department",authority
+3_P_2011_AS,HEVA-D75525B90B77,78,6,"interview 3: government official, planning department",authority
+3_P_2011_AS,HEVA-D75525B90B77,79,6,"interview 3: government official, planning department",authority
+3_P_2011_AS,HEVA-D75525B90B77,80,6,"interview 3: government official, planning department",authority
+3_P_2011_AS,HEVA-D75525B90B77,81,6,"interview 3: government official, planning department",authority
+3_P_2011_AS,HEVA-D75525B90B77,82,6,"interview 3: government official, planning department",authority
+3_P_2011_AS,HEVA-D75525B90B77,83,6,"interview 3: government official, planning department",authority
+3_P_2011_AS,HEVA-D75525B90B77,84,7,interview 4: architect,expert
+3_P_2011_AS,HEVA-D75525B90B77,85,7,interview 4: architect,expert
+3_P_2011_AS,HEVA-D75525B90B77,86,7,interview 4: architect,expert
+3_P_2011_AS,HEVA-D75525B90B77,87,7,interview 4: architect,expert
+3_P_2011_AS,HEVA-D75525B90B77,88,7,interview 4: architect,expert
+3_P_2011_AS,HEVA-D75525B90B77,89,7,interview 4: architect,expert
+3_P_2011_AS,HEVA-D75525B90B77,90,7,interview 4: architect,expert
+3_P_2011_AS,HEVA-D75525B90B77,91,7,interview 4: architect,expert
+3_P_2011_AS,HEVA-D75525B90B77,92,7,interview 4: architect,expert
+3_P_2011_AS,HEVA-D75525B90B77,93,7,interview 4: architect,expert
+3_P_2011_AS,HEVA-D75525B90B77,94,7,interview 4: architect,expert
+3_P_2011_AS,HEVA-D75525B90B77,95,7,interview 4: architect,expert
+3_P_2011_AS,HEVA-D75525B90B77,96,7,interview 4: architect,expert
+3_P_2011_AS,HEVA-D75525B90B77,97,7,interview 4: architect,expert
+3_P_2011_AS,HEVA-D75525B90B77,98,7,interview 4: architect,expert
+3_P_2011_AS,HEVA-D75525B90B77,99,7,interview 4: architect,expert
+3_P_2011_AS,HEVA-D75525B90B77,100,7,interview 4: architect,expert
+3_P_2011_AS,HEVA-D75525B90B77,101,7,interview 4: architect,expert
+3_P_2011_AS,HEVA-D75525B90B77,103,8,interview 4: architect,expert
+3_P_2011_AS,HEVA-D75525B90B77,104,8,interview 4: architect,expert
+3_P_2011_AS,HEVA-D75525B90B77,105,8,interview 4: architect,expert
+3_P_2011_AS,HEVA-D75525B90B77,106,8,interview 4: architect,expert
+3_P_2011_AS,HEVA-D75525B90B77,107,8,interview 4: architect,expert
+3_P_2011_AS,HEVA-D75525B90B77,108,8,interview 4: architect,expert
+3_P_2011_AS,HEVA-D75525B90B77,109,8,interview 4: architect,expert
+3_P_2011_AS,HEVA-D75525B90B77,110,8,interview 4: architect,expert
+3_P_2011_AS,HEVA-D75525B90B77,111,8,interview 4: architect,expert
+3_P_2011_AS,HEVA-D75525B90B77,112,8,interview 4: architect,expert
+3_P_2011_AS,HEVA-D75525B90B77,113,9,interview 5: architect,expert
+3_P_2011_AS,HEVA-D75525B90B77,114,9,interview 5: architect,expert
+3_P_2011_AS,HEVA-D75525B90B77,115,9,interview 5: architect,expert
+3_P_2011_AS,HEVA-D75525B90B77,116,9,interview 5: architect,expert
+3_P_2011_AS,HEVA-D75525B90B77,117,9,interview 5: architect,expert
+3_P_2011_AS,HEVA-D75525B90B77,118,9,interview 5: architect,expert
+3_P_2011_AS,HEVA-D75525B90B77,119,9,interview 5: architect,expert
+3_P_2011_AS,HEVA-D75525B90B77,120,9,interview 5: architect,expert
+3_P_2011_AS,HEVA-D75525B90B77,121,9,interview 5: architect,expert
+3_P_2011_AS,HEVA-D75525B90B77,122,9,interview 5: architect,expert
+3_P_2011_AS,HEVA-D75525B90B77,123,9,interview 5: architect,expert
+3_P_2011_AS,HEVA-D75525B90B77,124,9,interview 5: architect,expert
+3_P_2011_AS,HEVA-D75525B90B77,125,10,interview 5: architect,expert
+3_P_2011_AS,HEVA-D75525B90B77,126,10,interview 5: architect,expert
+3_P_2011_AS,HEVA-D75525B90B77,127,10,interview 5: architect,expert
+3_P_2011_AS,HEVA-D75525B90B77,128,10,interview 5: architect,expert
+3_P_2011_AS,HEVA-D75525B90B77,131,10,interview 5: architect,expert
+3_P_2011_AS,HEVA-D75525B90B77,132,10,interview 5: architect,expert
+3_P_2011_AS,HEVA-D75525B90B77,133,10,interview 5: architect,expert
+3_P_2011_AS,HEVA-D75525B90B77,134,10,interview 5: architect,expert
+3_P_2011_AS,HEVA-D75525B90B77,135,10,interview 5: architect,expert
+3_P_2011_AS,HEVA-D75525B90B77,136,10,interview 5: architect,expert
+3_P_2011_AS,HEVA-D75525B90B77,137,10,interview 5: architect,expert
+3_P_2011_AS,HEVA-D75525B90B77,138,10,interview 5: architect,expert
+3_P_2011_AS,HEVA-D75525B90B77,139,10,interview 5: architect,expert
+3_P_2011_AS,HEVA-D75525B90B77,140,10,interview 5: architect,expert
+3_P_2011_AS,HEVA-D75525B90B77,141,10,interview 5: architect,expert
+3_P_2011_AS,HEVA-D75525B90B77,142,11,"interview 6: government official, monuments bureau",authority
+3_P_2011_AS,HEVA-D75525B90B77,143,11,"interview 6: government official, monuments bureau",authority
+3_P_2011_AS,HEVA-D75525B90B77,144,11,"interview 6: government official, monuments bureau",authority
+3_P_2011_AS,HEVA-D75525B90B77,145,11,"interview 6: government official, monuments bureau",authority
+3_P_2011_AS,HEVA-D75525B90B77,146,11,"interview 6: government official, monuments bureau",authority
+3_P_2011_AS,HEVA-D75525B90B77,147,11,"interview 6: government official, monuments bureau",authority
+3_P_2011_AS,HEVA-D75525B90B77,148,11,"interview 6: government official, monuments bureau",authority
+3_P_2011_AS,HEVA-D75525B90B77,149,11,"interview 6: government official, monuments bureau",authority
+3_P_2011_AS,HEVA-D75525B90B77,150,12,"interview 6: government official, monuments bureau",authority
+3_P_2011_AS,HEVA-D75525B90B77,151,12,"interview 6: government official, monuments bureau",authority
+3_P_2011_AS,HEVA-D75525B90B77,152,12,"interview 6: government official, monuments bureau",authority
+3_P_2011_AS,HEVA-D75525B90B77,153,12,"interview 6: government official, monuments bureau",authority
+3_P_2011_AS,HEVA-D75525B90B77,154,12,"interview 6: government official, monuments bureau",authority
+3_P_2011_AS,HEVA-D75525B90B77,155,12,"interview 6: government official, monuments bureau",authority
+3_P_2011_AS,HEVA-D75525B90B77,156,12,"interview 6: government official, monuments bureau",authority
+3_P_2011_AS,HEVA-D75525B90B77,157,12,"interview 6: government official, monuments bureau",authority
+3_P_2011_AS,HEVA-D75525B90B77,158,12,"interview 6: government official, monuments bureau",authority
+3_P_2011_AS,HEVA-D75525B90B77,159,12,"interview 6: government official, monuments bureau",authority
+3_P_2011_AS,HEVA-D75525B90B77,160,12,"interview 6: government official, monuments bureau",authority
+3_P_2011_AS,HEVA-D75525B90B77,161,12,"interview 6: government official, monuments bureau",authority
+3_P_2011_AS,HEVA-D75525B90B77,162,12,"interview 6: government official, monuments bureau",authority
+3_P_2011_AS,HEVA-D75525B90B77,163,12,"interview 6: government official, monuments bureau",authority
+3_P_2011_AS,HEVA-D75525B90B77,164,12,"interview 6: government official, monuments bureau",authority
+3_P_2011_AS,HEVA-D75525B90B77,165,12,"interview 6: government official, monuments bureau",authority
+3_P_2011_AS,HEVA-D75525B90B77,166,13,"interview 6: government official, monuments bureau",authority
+3_P_2011_AS,HEVA-D75525B90B77,167,13,"interview 6: government official, monuments bureau",authority
+3_P_2011_AS,HEVA-D75525B90B77,168,13,"interview 6: government official, monuments bureau",authority
+3_P_2011_AS,HEVA-D75525B90B77,169,13,"interview 6: government official, monuments bureau",authority
+3_P_2011_AS,HEVA-D75525B90B77,170,13,"interview 6: government official, monuments bureau",authority
+3_P_2011_AS,HEVA-D75525B90B77,171,13,"interview 6: government official, monuments bureau",authority
+3_P_2011_AS,HEVA-D75525B90B77,172,13,"interview 6: government official, monuments bureau",authority
+3_P_2011_AS,HEVA-D75525B90B77,173,13,"interview 6: government official, monuments bureau",authority
+3_P_2011_AS,HEVA-D75525B90B77,174,13,"interview 6: government official, monuments bureau",authority
+3_P_2011_AS,HEVA-D75525B90B77,175,13,"interview 6: government official, monuments bureau",authority
+3_P_2011_AS,HEVA-D75525B90B77,176,13,"interview 6: government official, monuments bureau",authority
+3_P_2011_AS,HEVA-D75525B90B77,177,13,"interview 6: government official, monuments bureau",authority
+3_P_2011_AS,HEVA-D75525B90B77,178,13,"interview 6: government official, monuments bureau",authority
+3_P_2011_AS,HEVA-D75525B90B77,179,13,"interview 6: government official, monuments bureau",authority
+3_P_2011_AS,HEVA-D75525B90B77,180,13,"interview 6: government official, monuments bureau",authority
+3_P_2011_AS,HEVA-D75525B90B77,181,13,"interview 6: government official, monuments bureau",authority
+3_P_2011_AS,HEVA-D75525B90B77,182,14,"interview 7: government official, urban renewal",authority
+3_P_2011_AS,HEVA-D75525B90B77,183,14,"interview 7: government official, urban renewal",authority
+3_P_2011_AS,HEVA-D75525B90B77,184,14,"interview 7: government official, urban renewal",authority
+3_P_2011_AS,HEVA-D75525B90B77,185,14,"interview 7: government official, urban renewal",authority
+3_P_2011_AS,HEVA-D75525B90B77,186,14,"interview 7: government official, urban renewal",authority
+3_P_2011_AS,HEVA-D75525B90B77,187,14,"interview 7: government official, urban renewal",authority
+3_P_2011_AS,HEVA-D75525B90B77,188,14,"interview 7: government official, urban renewal",authority
+3_P_2011_AS,HEVA-D75525B90B77,189,14,"interview 7: government official, urban renewal",authority
+3_P_2011_AS,HEVA-D75525B90B77,190,14,"interview 7: government official, urban renewal",authority
+3_P_2011_AS,HEVA-D75525B90B77,191,14,"interview 7: government official, urban renewal",authority
+3_P_2011_AS,HEVA-D75525B90B77,192,14,"interview 7: government official, urban renewal",authority
+3_P_2011_AS,HEVA-D75525B90B77,193,14,"interview 7: government official, urban renewal",authority
+3_P_2011_AS,HEVA-D75525B90B77,194,14,"interview 7: government official, urban renewal",authority
+3_P_2011_AS,HEVA-D75525B90B77,195,14,"interview 7: government official, urban renewal",authority
+3_P_2011_AS,HEVA-D75525B90B77,196,14,"interview 7: government official, urban renewal",authority
+3_P_2011_AS,HEVA-D75525B90B77,197,14,"interview 7: government official, urban renewal",authority
+3_P_2011_AS,HEVA-D75525B90B77,198,14,"interview 7: government official, urban renewal",authority
+3_P_2011_AS,HEVA-D75525B90B77,199,14,"interview 7: government official, urban renewal",authority
+3_P_2011_AS,HEVA-D75525B90B77,200,14,"interview 7: government official, urban renewal",authority
+3_P_2011_AS,HEVA-D75525B90B77,201,14,"interview 7: government official, urban renewal",authority
+3_P_2011_AS,HEVA-D75525B90B77,202,14,"interview 7: government official, urban renewal",authority
+3_P_2011_AS,HEVA-D75525B90B77,203,15,"interview 7: government official, urban renewal",authority
+3_P_2011_AS,HEVA-D75525B90B77,204,15,"interview 7: government official, urban renewal",authority
+3_P_2011_AS,HEVA-D75525B90B77,205,15,"interview 7: government official, urban renewal",authority
+3_P_2011_AS,HEVA-D75525B90B77,206,15,"interview 7: government official, urban renewal",authority
+3_P_2011_AS,HEVA-D75525B90B77,207,15,"interview 7: government official, urban renewal",authority
+3_P_2011_AS,HEVA-D75525B90B77,208,15,"interview 7: government official, urban renewal",authority
+3_P_2011_AS,HEVA-D75525B90B77,209,15,"interview 7: government official, urban renewal",authority
+3_P_2011_AS,HEVA-D75525B90B77,210,15,"interview 7: government official, urban renewal",authority
+3_P_2011_AS,HEVA-D75525B90B77,211,15,"interview 7: government official, urban renewal",authority
+3_P_2011_AS,HEVA-D75525B90B77,212,15,"interview 7: government official, urban renewal",authority
+3_P_2011_AS,HEVA-D75525B90B77,213,15,"interview 7: government official, urban renewal",authority
+3_P_2011_AS,HEVA-D75525B90B77,214,15,"interview 7: government official, urban renewal",authority
+3_P_2011_AS,HEVA-D75525B90B77,215,15,"interview 7: government official, urban renewal",authority
+3_P_2011_AS,HEVA-D75525B90B77,216,15,"interview 7: government official, urban renewal",authority
+3_P_2011_AS,HEVA-D75525B90B77,217,15,"interview 7: government official, urban renewal",authority
+3_P_2011_AS,HEVA-D75525B90B77,218,15,"interview 7: government official, urban renewal",authority
+3_P_2011_AS,HEVA-D75525B90B77,219,15,"interview 7: government official, urban renewal",authority
+3_P_2011_AS,HEVA-D75525B90B77,220,15,"interview 7: government official, urban renewal",authority
+3_P_2011_AS,HEVA-D75525B90B77,221,15,"interview 7: government official, urban renewal",authority
+3_P_2011_AS,HEVA-D75525B90B77,222,15,"interview 7: government official, urban renewal",authority
+3_P_2011_AS,HEVA-D75525B90B77,223,15,"interview 7: government official, urban renewal",authority
+3_P_2011_AS,HEVA-D75525B90B77,224,15,"interview 7: government official, urban renewal",authority
+3_P_2011_AS,HEVA-D75525B90B77,225,16,"interview 7: government official, urban renewal",authority
+3_P_2011_AS,HEVA-D75525B90B77,226,16,"interview 7: government official, urban renewal",authority
+3_P_2011_AS,HEVA-D75525B90B77,227,16,"interview 7: government official, urban renewal",authority
+3_P_2011_AS,HEVA-D75525B90B77,228,16,"interview 7: government official, urban renewal",authority
+3_P_2011_AS,HEVA-D75525B90B77,229,16,"interview 7: government official, urban renewal",authority
+3_P_2011_AS,HEVA-D75525B90B77,230,16,"interview 7: government official, urban renewal",authority
+3_P_2011_AS,HEVA-D75525B90B77,231,16,"interview 7: government official, urban renewal",authority
+3_P_2011_AS,HEVA-D75525B90B77,232,16,"interview 7: government official, urban renewal",authority
+3_P_2011_AS,HEVA-D75525B90B77,233,16,"interview 7: government official, urban renewal",authority
+3_P_2011_AS,HEVA-D75525B90B77,234,16,"interview 7: government official, urban renewal",authority
+3_P_2011_AS,HEVA-D75525B90B77,235,16,"interview 7: government official, urban renewal",authority
+3_P_2011_AS,HEVA-D75525B90B77,236,16,"interview 7: government official, urban renewal",authority
+3_P_2011_AS,HEVA-D75525B90B77,237,16,"interview 7: government official, urban renewal",authority
+3_P_2011_AS,HEVA-D75525B90B77,238,17,"interview 8: government official, planning department",authority
+3_P_2011_AS,HEVA-D75525B90B77,239,17,"interview 8: government official, planning department",authority
+3_P_2011_AS,HEVA-D75525B90B77,240,17,"interview 8: government official, planning department",authority
+3_P_2011_AS,HEVA-D75525B90B77,241,17,"interview 8: government official, planning department",authority
+3_P_2011_AS,HEVA-D75525B90B77,242,17,"interview 8: government official, planning department",authority
+3_P_2011_AS,HEVA-D75525B90B77,243,17,"interview 8: government official, planning department",authority
+3_P_2011_AS,HEVA-D75525B90B77,244,17,"interview 8: government official, planning department",authority
+3_P_2011_AS,HEVA-D75525B90B77,245,17,"interview 8: government official, planning department",authority
+3_P_2011_AS,HEVA-D75525B90B77,246,17,"interview 8: government official, planning department",authority
+3_P_2011_AS,HEVA-D75525B90B77,247,17,"interview 8: government official, planning department",authority
+3_P_2011_AS,HEVA-D75525B90B77,248,17,"interview 8: government official, planning department",authority
+3_P_2011_AS,HEVA-D75525B90B77,249,17,"interview 8: government official, planning department",authority
+3_P_2011_AS,HEVA-D75525B90B77,250,17,"interview 8: government official, planning department",authority
+3_P_2011_AS,HEVA-D75525B90B77,251,17,"interview 8: government official, planning department",authority
+3_P_2011_AS,HEVA-D75525B90B77,252,17,"interview 8: government official, planning department",authority
+3_P_2011_AS,HEVA-D75525B90B77,253,17,"interview 8: government official, planning department",authority
+3_P_2011_AS,HEVA-D75525B90B77,254,17,"interview 8: government official, planning department",authority
+3_P_2011_AS,HEVA-D75525B90B77,255,17,"interview 8: government official, planning department",authority
+3_P_2011_AS,HEVA-D75525B90B77,256,17,"interview 8: government official, planning department",authority
+3_P_2011_AS,HEVA-D75525B90B77,257,17,"interview 8: government official, planning department",authority
+3_P_2011_AS,HEVA-D75525B90B77,258,17,"interview 8: government official, planning department",authority
+3_P_2011_AS,HEVA-D75525B90B77,259,17,"interview 8: government official, planning department",authority
+3_P_2011_AS,HEVA-D75525B90B77,260,17,"interview 8: government official, planning department",authority
+3_P_2011_AS,HEVA-D75525B90B77,261,17,"interview 8: government official, planning department",authority
+3_P_2011_AS,HEVA-D75525B90B77,262,18,"interview 8: government official, planning department",authority
+3_P_2011_AS,HEVA-D75525B90B77,263,18,"interview 8: government official, planning department",authority
+3_P_2011_AS,HEVA-D75525B90B77,264,18,"interview 8: government official, planning department",authority
+3_P_2011_AS,HEVA-D75525B90B77,265,18,"interview 8: government official, planning department",authority
+3_P_2011_AS,HEVA-D75525B90B77,266,18,"interview 8: government official, planning department",authority
+3_P_2011_AS,HEVA-D75525B90B77,267,18,"interview 8: government official, planning department",authority
+3_P_2011_AS,HEVA-D75525B90B77,268,18,"interview 8: government official, planning department",authority
+3_P_2011_AS,HEVA-D75525B90B77,269,18,"interview 8: government official, planning department",authority
+3_P_2011_AS,HEVA-D75525B90B77,270,18,"interview 8: government official, planning department",authority
+3_P_2011_AS,HEVA-D75525B90B77,271,19,interview 9: university professor of architecture,expert
+3_P_2011_AS,HEVA-D75525B90B77,272,19,interview 9: university professor of architecture,expert
+3_P_2011_AS,HEVA-D75525B90B77,273,19,interview 9: university professor of architecture,expert
+3_P_2011_AS,HEVA-D75525B90B77,276,19,interview 9: university professor of architecture,expert
+3_P_2011_AS,HEVA-D75525B90B77,277,19,interview 9: university professor of architecture,expert
+3_P_2011_AS,HEVA-D75525B90B77,278,19,interview 9: university professor of architecture,expert
+3_P_2011_AS,HEVA-D75525B90B77,279,19,interview 9: university professor of architecture,expert
+3_P_2011_AS,HEVA-D75525B90B77,280,19,interview 9: university professor of architecture,expert
+3_P_2011_AS,HEVA-D75525B90B77,281,19,interview 9: university professor of architecture,expert
+3_P_2011_AS,HEVA-D75525B90B77,282,19,interview 9: university professor of architecture,expert
+3_P_2011_AS,HEVA-D75525B90B77,283,19,interview 9: university professor of architecture,expert
+3_P_2011_AS,HEVA-D75525B90B77,284,20,"interview 10: architect, monument foundation board member",expert
+3_P_2011_AS,HEVA-D75525B90B77,285,20,"interview 10: architect, monument foundation board member",expert
+3_P_2011_AS,HEVA-D75525B90B77,286,20,"interview 10: architect, monument foundation board member",expert
+3_P_2011_AS,HEVA-D75525B90B77,287,20,"interview 10: architect, monument foundation board member",expert
+3_P_2011_AS,HEVA-D75525B90B77,288,20,"interview 10: architect, monument foundation board member",expert
+3_P_2011_AS,HEVA-D75525B90B77,289,20,"interview 10: architect, monument foundation board member",expert
+3_P_2011_AS,HEVA-D75525B90B77,290,20,"interview 10: architect, monument foundation board member",expert
+3_P_2011_AS,HEVA-D75525B90B77,291,20,"interview 10: architect, monument foundation board member",expert
+3_P_2011_AS,HEVA-D75525B90B77,292,20,"interview 10: architect, monument foundation board member",expert
+3_P_2011_AS,HEVA-D75525B90B77,293,20,"interview 10: architect, monument foundation board member",expert
+3_P_2011_AS,HEVA-D75525B90B77,294,20,"interview 10: architect, monument foundation board member",expert
+3_P_2011_AS,HEVA-D75525B90B77,295,20,"interview 10: architect, monument foundation board member",expert
+3_P_2011_AS,HEVA-D75525B90B77,296,20,"interview 10: architect, monument foundation board member",expert
+3_P_2011_AS,HEVA-D75525B90B77,299,21,"interview 10: architect, monument foundation board member",expert
+3_P_2011_AS,HEVA-D75525B90B77,300,21,"interview 10: architect, monument foundation board member",expert
+3_P_2011_AS,HEVA-D75525B90B77,301,21,"interview 10: architect, monument foundation board member",expert
+3_P_2011_AS,HEVA-D75525B90B77,302,21,"interview 10: architect, monument foundation board member",expert
+3_P_2011_AS,HEVA-D75525B90B77,303,21,"interview 10: architect, monument foundation board member",expert
+3_P_2011_AS,HEVA-D75525B90B77,304,21,"interview 10: architect, monument foundation board member",expert
+3_P_2011_AS,HEVA-D75525B90B77,305,21,"interview 10: architect, monument foundation board member",expert
+3_P_2011_AS,HEVA-D75525B90B77,306,21,"interview 10: architect, monument foundation board member",expert
+3_P_2011_AS,HEVA-D75525B90B77,307,21,"interview 10: architect, monument foundation board member",expert
+3_P_2011_AS,HEVA-D75525B90B77,308,21,"interview 10: architect, monument foundation board member",expert
+3_P_2011_AS,HEVA-D75525B90B77,309,21,"interview 10: architect, monument foundation board member",expert
+3_P_2011_AS,HEVA-D75525B90B77,310,21,"interview 10: architect, monument foundation board member",expert
+3_P_2011_AS,HEVA-D75525B90B77,311,21,"interview 10: architect, monument foundation board member",expert
+3_P_2011_AS,HEVA-D75525B90B77,312,21,"interview 10: architect, monument foundation board member",expert
+3_P_2011_AS,HEVA-D75525B90B77,313,21,"interview 10: architect, monument foundation board member",expert
+3_P_2011_AS,HEVA-D75525B90B77,314,21,"interview 10: architect, monument foundation board member",expert
+3_P_2011_AS,HEVA-D75525B90B77,315,21,"interview 10: architect, monument foundation board member",expert
+3_P_2011_AS,HEVA-D75525B90B77,316,21,"interview 10: architect, monument foundation board member",expert
+3_P_2011_AS,HEVA-D75525B90B77,317,21,"interview 10: architect, monument foundation board member",expert
+3_P_2011_AS,HEVA-D75525B90B77,318,21,"interview 10: architect, monument foundation board member",expert
+3_P_2011_AS,HEVA-D75525B90B77,319,21,"interview 10: architect, monument foundation board member",expert
+3_P_2011_AS,HEVA-D75525B90B77,320,21,"interview 10: architect, monument foundation board member",expert
+3_P_2011_AS,HEVA-D75525B90B77,321,21,"interview 10: architect, monument foundation board member",expert
+3_P_2011_AS,HEVA-D75525B90B77,322,21,"interview 10: architect, monument foundation board member",expert
+3_P_2011_AS,HEVA-D75525B90B77,323,22,"interview 10: architect, monument foundation board member",expert
+3_P_2011_AS,HEVA-D75525B90B77,324,22,"interview 10: architect, monument foundation board member",expert
+3_P_2011_AS,HEVA-D75525B90B77,325,22,"interview 10: architect, monument foundation board member",expert
+3_P_2011_AS,HEVA-D75525B90B77,326,22,"interview 10: architect, monument foundation board member",expert
+3_P_2011_AS,HEVA-D75525B90B77,327,22,"interview 10: architect, monument foundation board member",expert
+3_P_2011_AS,HEVA-D75525B90B77,328,22,"interview 10: architect, monument foundation board member",expert
+3_P_2011_AS,HEVA-D75525B90B77,329,22,"interview 10: architect, monument foundation board member",expert
+3_P_2011_AS,HEVA-D75525B90B77,330,22,"interview 10: architect, monument foundation board member",expert
+3_P_2011_AS,HEVA-D75525B90B77,331,22,"interview 10: architect, monument foundation board member",expert
+3_P_2011_AS,HEVA-D75525B90B77,332,22,"interview 10: architect, monument foundation board member",expert
+3_P_2011_AS,HEVA-D75525B90B77,333,22,"interview 10: architect, monument foundation board member",expert
+3_P_2011_AS,HEVA-D75525B90B77,334,22,"interview 10: architect, monument foundation board member",expert
+3_P_2011_AS,HEVA-D75525B90B77,335,22,"interview 10: architect, monument foundation board member",expert
+3_P_2011_AS,HEVA-D75525B90B77,336,23,interview 11: neighbourhood federation volunteer,public
+3_P_2011_AS,HEVA-D75525B90B77,337,23,interview 11: neighbourhood federation volunteer,public
+3_P_2011_AS,HEVA-D75525B90B77,338,23,interview 11: neighbourhood federation volunteer,public
+3_P_2011_AS,HEVA-D75525B90B77,339,23,interview 11: neighbourhood federation volunteer,public
+3_P_2011_AS,HEVA-D75525B90B77,340,23,interview 11: neighbourhood federation volunteer,public
+3_P_2011_AS,HEVA-D75525B90B77,341,23,interview 11: neighbourhood federation volunteer,public
+3_P_2011_AS,HEVA-D75525B90B77,342,23,interview 11: neighbourhood federation volunteer,public
+3_P_2011_AS,HEVA-D75525B90B77,343,23,interview 11: neighbourhood federation volunteer,public
+3_P_2011_AS,HEVA-D75525B90B77,344,23,interview 11: neighbourhood federation volunteer,public
+3_P_2011_AS,HEVA-D75525B90B77,345,23,interview 11: neighbourhood federation volunteer,public
+3_P_2011_AS,HEVA-D75525B90B77,346,23,interview 11: neighbourhood federation volunteer,public
+3_P_2011_AS,HEVA-D75525B90B77,347,23,interview 11: neighbourhood federation volunteer,public
+3_P_2011_AS,HEVA-D75525B90B77,348,24,interview 11: neighbourhood federation volunteer,public
+3_P_2011_AS,HEVA-D75525B90B77,349,24,interview 11: neighbourhood federation volunteer,public
+3_P_2011_AS,HEVA-D75525B90B77,350,24,interview 11: neighbourhood federation volunteer,public
+3_P_2011_AS,HEVA-D75525B90B77,351,24,interview 11: neighbourhood federation volunteer,public
+3_P_2011_AS,HEVA-D75525B90B77,352,24,interview 11: neighbourhood federation volunteer,public
+3_P_2011_AS,HEVA-D75525B90B77,353,24,interview 11: neighbourhood federation volunteer,public
+3_P_2011_AS,HEVA-D75525B90B77,354,24,interview 11: neighbourhood federation volunteer,public
+3_P_2011_AS,HEVA-D75525B90B77,355,24,interview 11: neighbourhood federation volunteer,public
+3_P_2011_AS,HEVA-D75525B90B77,356,24,interview 11: neighbourhood federation volunteer,public
+3_P_2011_AS,HEVA-D75525B90B77,357,24,interview 11: neighbourhood federation volunteer,public
+3_P_2011_AS,HEVA-D75525B90B77,358,24,interview 11: neighbourhood federation volunteer,public
+3_P_2011_AS,HEVA-D75525B90B77,359,24,interview 11: neighbourhood federation volunteer,public
+3_P_2011_AS,HEVA-D75525B90B77,360,24,interview 11: neighbourhood federation volunteer,public
+3_P_2011_AS,HEVA-D75525B90B77,361,24,interview 11: neighbourhood federation volunteer,public
+3_P_2011_AS,HEVA-D75525B90B77,362,24,interview 11: neighbourhood federation volunteer,public
+3_P_2011_AS,HEVA-D75525B90B77,363,24,interview 11: neighbourhood federation volunteer,public
+3_P_2011_AS,HEVA-D75525B90B77,364,25,"interview 12: restoration architect, monument foundations",expert
+3_P_2011_AS,HEVA-D75525B90B77,365,25,"interview 12: restoration architect, monument foundations",expert
+3_P_2011_AS,HEVA-D75525B90B77,366,25,"interview 12: restoration architect, monument foundations",expert
+3_P_2011_AS,HEVA-D75525B90B77,367,25,"interview 12: restoration architect, monument foundations",expert
+3_P_2011_AS,HEVA-D75525B90B77,368,25,"interview 12: restoration architect, monument foundations",expert
+3_P_2011_AS,HEVA-D75525B90B77,369,25,"interview 12: restoration architect, monument foundations",expert
+3_P_2011_AS,HEVA-D75525B90B77,370,25,"interview 12: restoration architect, monument foundations",expert
+3_P_2011_AS,HEVA-D75525B90B77,371,25,"interview 12: restoration architect, monument foundations",expert
+3_P_2011_AS,HEVA-D75525B90B77,372,25,"interview 12: restoration architect, monument foundations",expert
+3_P_2011_AS,HEVA-D75525B90B77,373,25,"interview 12: restoration architect, monument foundations",expert
+3_P_2011_AS,HEVA-D75525B90B77,374,25,"interview 12: restoration architect, monument foundations",expert
+3_P_2011_AS,HEVA-D75525B90B77,375,26,"interview 12: restoration architect, monument foundations",expert
+3_P_2011_AS,HEVA-D75525B90B77,376,26,"interview 12: restoration architect, monument foundations",expert
+3_P_2011_AS,HEVA-D75525B90B77,377,26,"interview 12: restoration architect, monument foundations",expert
+3_P_2011_AS,HEVA-D75525B90B77,378,26,"interview 12: restoration architect, monument foundations",expert
+3_P_2011_AS,HEVA-D75525B90B77,379,26,"interview 12: restoration architect, monument foundations",expert
+3_P_2011_AS,HEVA-D75525B90B77,380,26,"interview 12: restoration architect, monument foundations",expert
+3_P_2011_AS,HEVA-D75525B90B77,381,26,"interview 12: restoration architect, monument foundations",expert
+3_P_2011_AS,HEVA-D75525B90B77,383,26,"interview 12: restoration architect, monument foundations",expert
+3_P_2011_AS,HEVA-D75525B90B77,384,26,"interview 12: restoration architect, monument foundations",expert
+3_P_2011_AS,HEVA-D75525B90B77,385,26,"interview 12: restoration architect, monument foundations",expert
+3_P_2011_AS,HEVA-D75525B90B77,386,26,"interview 12: restoration architect, monument foundations",expert
+3_P_2011_AS,HEVA-D75525B90B77,387,26,"interview 12: restoration architect, monument foundations",expert
+3_P_2011_AS,HEVA-D75525B90B77,388,26,"interview 12: restoration architect, monument foundations",expert
+3_P_2011_AS,HEVA-D75525B90B77,390,27,"interview 13: architect, monument foundation chair",expert
+3_P_2011_AS,HEVA-D75525B90B77,391,27,"interview 13: architect, monument foundation chair",expert
+3_P_2011_AS,HEVA-D75525B90B77,392,27,"interview 13: architect, monument foundation chair",expert
+3_P_2011_AS,HEVA-D75525B90B77,393,27,"interview 13: architect, monument foundation chair",expert
+3_P_2011_AS,HEVA-D75525B90B77,394,27,"interview 13: architect, monument foundation chair",expert
+3_P_2011_AS,HEVA-D75525B90B77,395,27,"interview 13: architect, monument foundation chair",expert
+3_P_2011_AS,HEVA-D75525B90B77,396,27,"interview 13: architect, monument foundation chair",expert
+3_P_2011_AS,HEVA-D75525B90B77,397,27,"interview 13: architect, monument foundation chair",expert
+3_P_2011_AS,HEVA-D75525B90B77,398,27,"interview 13: architect, monument foundation chair",expert
+3_P_2011_AS,HEVA-D75525B90B77,399,27,"interview 13: architect, monument foundation chair",expert
+3_P_2011_AS,HEVA-D75525B90B77,400,27,"interview 13: architect, monument foundation chair",expert
+3_P_2011_AS,HEVA-D75525B90B77,401,27,"interview 13: architect, monument foundation chair",expert
+3_P_2011_AS,HEVA-D75525B90B77,402,27,"interview 13: architect, monument foundation chair",expert
+3_P_2011_AS,HEVA-D75525B90B77,403,27,"interview 13: architect, monument foundation chair",expert
+3_P_2011_AS,HEVA-D75525B90B77,404,28,"interview 13: architect, monument foundation chair",expert
+3_P_2011_AS,HEVA-D75525B90B77,405,28,"interview 13: architect, monument foundation chair",expert
+3_P_2011_AS,HEVA-D75525B90B77,406,28,"interview 13: architect, monument foundation chair",expert
+3_P_2011_AS,HEVA-D75525B90B77,407,28,"interview 13: architect, monument foundation chair",expert
+3_P_2011_AS,HEVA-D75525B90B77,408,28,"interview 13: architect, monument foundation chair",expert
+3_P_2011_AS,HEVA-D75525B90B77,409,28,"interview 13: architect, monument foundation chair",expert
+3_P_2011_AS,HEVA-D75525B90B77,410,28,"interview 13: architect, monument foundation chair",expert
+3_P_2011_AS,HEVA-D75525B90B77,411,28,"interview 13: architect, monument foundation chair",expert
+3_P_2011_AS,HEVA-D75525B90B77,412,28,"interview 13: architect, monument foundation chair",expert
+3_P_2011_AS,HEVA-D75525B90B77,413,28,"interview 13: architect, monument foundation chair",expert
+3_P_2011_AS,HEVA-D75525B90B77,414,28,"interview 13: architect, monument foundation chair",expert
+3_P_2011_AS,HEVA-D75525B90B77,415,28,"interview 13: architect, monument foundation chair",expert
+3_P_2011_AS,HEVA-D75525B90B77,416,28,"interview 13: architect, monument foundation chair",expert
+3_P_2011_AS,HEVA-D75525B90B77,417,28,"interview 13: architect, monument foundation chair",expert
+3_P_2011_AS,HEVA-D75525B90B77,418,28,"interview 13: architect, monument foundation chair",expert
+3_P_2011_AS,HEVA-D75525B90B77,419,28,"interview 13: architect, monument foundation chair",expert
+3_P_2011_AS,HEVA-D75525B90B77,420,28,"interview 13: architect, monument foundation chair",expert
+3_P_2011_AS,HEVA-D75525B90B77,421,28,"interview 13: architect, monument foundation chair",expert
+3_P_2011_AS,HEVA-D75525B90B77,422,28,"interview 13: architect, monument foundation chair",expert
+3_P_2011_AS,HEVA-D75525B90B77,423,28,"interview 13: architect, monument foundation chair",expert
+3_P_2011_AS,HEVA-D75525B90B77,424,28,"interview 13: architect, monument foundation chair",expert
+3_P_2011_AS,HEVA-D75525B90B77,425,28,"interview 13: architect, monument foundation chair",expert
+3_P_2011_AS,HEVA-D75525B90B77,426,28,"interview 13: architect, monument foundation chair",expert
+3_P_2011_AS,HEVA-D75525B90B77,427,29,interview 14: heritage and social fund director,expert
+3_P_2011_AS,HEVA-D75525B90B77,428,29,interview 14: heritage and social fund director,expert
+3_P_2011_AS,HEVA-D75525B90B77,429,29,interview 14: heritage and social fund director,expert
+3_P_2011_AS,HEVA-D75525B90B77,430,29,interview 14: heritage and social fund director,expert
+3_P_2011_AS,HEVA-D75525B90B77,431,29,interview 14: heritage and social fund director,expert
+3_P_2011_AS,HEVA-D75525B90B77,432,29,interview 14: heritage and social fund director,expert
+3_P_2011_AS,HEVA-D75525B90B77,433,29,interview 14: heritage and social fund director,expert
+3_P_2011_AS,HEVA-D75525B90B77,434,29,interview 14: heritage and social fund director,expert
+3_P_2011_AS,HEVA-D75525B90B77,435,29,interview 14: heritage and social fund director,expert
+3_P_2011_AS,HEVA-D75525B90B77,436,29,interview 14: heritage and social fund director,expert
+3_P_2011_AS,HEVA-D75525B90B77,437,29,interview 14: heritage and social fund director,expert
+3_P_2011_AS,HEVA-D75525B90B77,438,29,interview 14: heritage and social fund director,expert
+3_P_2011_AS,HEVA-D75525B90B77,439,29,interview 14: heritage and social fund director,expert
+3_P_2011_AS,HEVA-D75525B90B77,440,29,interview 14: heritage and social fund director,expert
+3_P_2011_AS,HEVA-D75525B90B77,441,29,interview 14: heritage and social fund director,expert
+3_P_2011_AS,HEVA-D75525B90B77,444,30,interview 14: heritage and social fund director,expert
+3_P_2011_AS,HEVA-D75525B90B77,445,30,interview 14: heritage and social fund director,expert
+3_P_2011_AS,HEVA-D75525B90B77,446,30,interview 14: heritage and social fund director,expert
+3_P_2011_AS,HEVA-D75525B90B77,447,30,interview 14: heritage and social fund director,expert
+3_P_2011_AS,HEVA-D75525B90B77,448,30,interview 14: heritage and social fund director,expert
+3_P_2011_AS,HEVA-D75525B90B77,449,30,interview 14: heritage and social fund director,expert
+3_P_2011_AS,HEVA-D75525B90B77,450,30,interview 14: heritage and social fund director,expert
+3_P_2011_AS,HEVA-D75525B90B77,451,30,interview 14: heritage and social fund director,expert
+3_P_2011_AS,HEVA-D75525B90B77,452,30,interview 14: heritage and social fund director,expert
+3_P_2011_AS,HEVA-D75525B90B77,453,30,interview 14: heritage and social fund director,expert
+3_P_2011_AS,HEVA-D75525B90B77,454,30,interview 14: heritage and social fund director,expert
+3_P_2011_AS,HEVA-D75525B90B77,455,30,interview 14: heritage and social fund director,expert
+3_P_2011_AS,HEVA-D75525B90B77,456,30,interview 14: heritage and social fund director,expert
+3_P_2011_AS,HEVA-D75525B90B77,457,30,interview 14: heritage and social fund director,expert
+3_P_2011_AS,HEVA-D75525B90B77,458,30,interview 14: heritage and social fund director,expert
+3_P_2011_AS,HEVA-D75525B90B77,459,30,interview 14: heritage and social fund director,expert
+3_P_2011_AS,HEVA-D75525B90B77,460,30,interview 14: heritage and social fund director,expert
+3_P_2011_AS,HEVA-D75525B90B77,461,30,interview 14: heritage and social fund director,expert
+3_P_2011_AS,HEVA-D75525B90B77,462,30,interview 14: heritage and social fund director,expert
+3_P_2011_AS,HEVA-D75525B90B77,463,30,interview 14: heritage and social fund director,expert
+3_P_2011_AS,HEVA-D75525B90B77,464,30,interview 14: heritage and social fund director,expert
+3_P_2011_AS,HEVA-D75525B90B77,465,30,interview 14: heritage and social fund director,expert
+3_P_2011_AS,HEVA-D75525B90B77,468,31,interview 15: hotel owner,public
+3_P_2011_AS,HEVA-D75525B90B77,469,31,interview 15: hotel owner,public
+3_P_2011_AS,HEVA-D75525B90B77,470,31,interview 15: hotel owner,public
+3_P_2011_AS,HEVA-D75525B90B77,471,31,interview 15: hotel owner,public
+3_P_2011_AS,HEVA-D75525B90B77,472,31,interview 15: hotel owner,public
+3_P_2011_AS,HEVA-D75525B90B77,473,31,interview 15: hotel owner,public
+3_P_2011_AS,HEVA-D75525B90B77,474,31,interview 15: hotel owner,public
+3_P_2011_AS,HEVA-D75525B90B77,475,31,interview 15: hotel owner,public
+3_P_2011_AS,HEVA-D75525B90B77,476,31,interview 15: hotel owner,public
+3_P_2011_AS,HEVA-D75525B90B77,477,31,interview 15: hotel owner,public
+3_P_2011_AS,HEVA-D75525B90B77,478,32,interview 15: hotel owner,public
+3_P_2011_AS,HEVA-D75525B90B77,479,32,interview 15: hotel owner,public
+3_P_2011_AS,HEVA-D75525B90B77,480,32,interview 15: hotel owner,public
+3_P_2011_AS,HEVA-D75525B90B77,481,32,interview 15: hotel owner,public
+3_P_2011_AS,HEVA-D75525B90B77,482,32,interview 15: hotel owner,public
+3_P_2011_AS,HEVA-D75525B90B77,483,32,interview 15: hotel owner,public
+3_P_2011_AS,HEVA-D75525B90B77,484,32,interview 15: hotel owner,public
+3_P_2011_AS,HEVA-D75525B90B77,485,32,interview 15: hotel owner,public
+3_P_2011_AS,HEVA-D75525B90B77,486,32,interview 15: hotel owner,public
+3_P_2011_AS,HEVA-D75525B90B77,487,32,interview 15: hotel owner,public
+3_P_2011_AS,HEVA-D75525B90B77,488,32,interview 15: hotel owner,public
+3_P_2011_AS,HEVA-D75525B90B77,489,32,interview 15: hotel owner,public
+3_P_2011_AS,HEVA-D75525B90B77,490,32,interview 15: hotel owner,public
+3_P_2011_AS,HEVA-D75525B90B77,491,32,interview 15: hotel owner,public
+3_P_2011_AS,HEVA-D75525B90B77,492,32,interview 15: hotel owner,public
+3_P_2011_AS,HEVA-D75525B90B77,493,32,interview 15: hotel owner,public
+3_P_2011_AS,HEVA-D75525B90B77,494,32,interview 15: hotel owner,public
+3_P_2011_AS,HEVA-D75525B90B77,495,32,interview 15: hotel owner,public
+3_P_2011_AS,HEVA-D75525B90B77,496,32,interview 15: hotel owner,public
+3_P_2011_AS,HEVA-D75525B90B77,497,33,interview 15: hotel owner,public
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,1,1,"interview: government official, ministry",authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,2,1,interview: heritage society chairman,expert
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,3,1,interview: heritage society chairman,expert
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,4,1,interview: heritage society chairman,expert
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,5,1,"interview: government official, urban planning",authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,6,1,"interview: government official, urban planning",authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,7,1,"interview: government official, urban planning",authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,8,1,"interview: government official, urban planning",authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,9,1,"interview: government official, urban planning",authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,10,1,"interview: government official, conservation authority",authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,11,1,"interview: government official, conservation authority",authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,12,1,"interview: government official, conservation authority",authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,13,1,"interview: government official, conservation authority",authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,14,1,"interview: government official, conservation authority",authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,16,2,quotation: World Heritage Committee decision,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,17,2,quotation: World Heritage Committee decision,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,18,2,quotation: ICOMOS advisory body evaluation,expert
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,19,2,quotation: ICOMOS advisory body evaluation,expert
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,20,2,quotation: ICOMOS advisory body evaluation,expert
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,21,2,quotation: World Heritage Committee decision,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,22,2,quotation: World Heritage Committee decision,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,23,2,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,24,2,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,26,2,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,27,2,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,28,2,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,29,2,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,30,2,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,31,2,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,32,2,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,34,3,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,35,3,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,36,3,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,37,3,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,38,5,quotation: World Heritage Committee decision,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,39,5,quotation: World Heritage Committee decision,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,40,5,quotation: ICOMOS advisory body evaluation,expert
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,41,5,quotation: ICOMOS advisory body evaluation,expert
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,42,5,quotation: ICOMOS advisory body evaluation,expert
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,43,5,quotation: ICOMOS advisory body evaluation,expert
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,44,5,quotation: ICOMOS advisory body evaluation,expert
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,45,5,quotation: ICOMOS advisory body evaluation,expert
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,46,5,quotation: ICOMOS advisory body evaluation,expert
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,47,5,quotation: ICOMOS advisory body evaluation,expert
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,48,5,quotation: ICOMOS advisory body evaluation,expert
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,49,5,quotation: World Heritage Committee decision,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,50,5,quotation: World Heritage Committee decision,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,51,5,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,52,5,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,53,5,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,54,5,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,55,5,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,56,5,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,57,5,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,59,6,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,60,6,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,61,6,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,62,6,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,63,6,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,64,6,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,65,6,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,66,6,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,67,6,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,68,6,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,69,6,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,70,6,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,71,6,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,72,6,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,73,6,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,74,6,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,75,6,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,76,6,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,78,7,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,79,7,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,80,7,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,81,7,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,82,8,quotation: ICOMOS advisory body evaluation,expert
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,83,8,quotation: ICOMOS advisory body evaluation,expert
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,84,8,quotation: ICOMOS advisory body evaluation,expert
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,85,8,quotation: ICOMOS advisory body evaluation,expert
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,86,8,quotation: ICOMOS advisory body evaluation,expert
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,87,8,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,88,8,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,89,8,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,90,8,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,91,8,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,92,8,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,93,8,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,94,8,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,95,8,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,96,8,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,97,8,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,98,8,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,99,8,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,100,8,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,102,9,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,103,9,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,104,9,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,105,9,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,106,9,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,107,9,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,108,9,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,109,9,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,110,9,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,111,9,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,112,9,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,113,9,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,114,9,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,115,9,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,116,10,quotation: ICOMOS advisory body evaluation,expert
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,117,10,quotation: ICOMOS advisory body evaluation,expert
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,118,10,quotation: ICOMOS advisory body evaluation,expert
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,119,10,quotation: ICOMOS advisory body evaluation,expert
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,120,10,quotation: ICOMOS advisory body evaluation,expert
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,121,10,quotation: ICOMOS advisory body evaluation,expert
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,122,10,quotation: ICOMOS advisory body evaluation,expert
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,123,10,quotation: ICOMOS advisory body evaluation,expert
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,124,10,quotation: ICOMOS advisory body evaluation,expert
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,125,10,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,126,10,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,127,10,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,128,10,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,129,10,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,130,10,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,131,10,quotation: ICOMOS advisory body evaluation,expert
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,132,10,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,133,10,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,135,11,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,136,11,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,137,11,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,138,11,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,139,11,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,140,12,quotation: ICOMOS advisory body evaluation,expert
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,141,12,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,142,12,quotation: ICOMOS advisory body evaluation,expert
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,143,13,quotation: World Heritage Committee decision,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,144,13,quotation: World Heritage Committee decision,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,145,13,quotation: World Heritage Committee decision,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,146,13,quotation: World Heritage Committee decision,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,147,13,quotation: ICOMOS advisory body evaluation,expert
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,148,13,quotation: ICOMOS advisory body evaluation,expert
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,149,13,quotation: ICOMOS advisory body evaluation,expert
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,150,13,quotation: ICOMOS advisory body evaluation,expert
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,151,13,quotation: World Heritage Committee decision,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,152,13,quotation: ICOMOS advisory body evaluation,expert
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,153,13,quotation: World Heritage Committee decision,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,154,13,quotation: ICOMOS advisory body evaluation,expert
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,155,13,quotation: ICOMOS advisory body evaluation,expert
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,156,13,quotation: ICOMOS advisory body evaluation,expert
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,157,13,quotation: ICOMOS advisory body evaluation,expert
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,158,13,quotation: ICOMOS advisory body evaluation,expert
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,159,13,quotation: World Heritage Committee decision,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,160,13,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,161,13,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,162,13,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,164,14,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,165,14,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,166,14,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,167,14,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,168,14,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,169,14,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,170,14,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,171,14,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,172,14,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,173,14,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,174,14,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,175,14,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,176,15,quotation: World Heritage Committee decision,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,177,15,quotation: World Heritage Committee decision,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,178,15,quotation: World Heritage Committee decision,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,179,15,quotation: World Heritage Committee decision,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,180,15,quotation: ICOMOS advisory body evaluation,expert
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,181,15,quotation: ICOMOS advisory body evaluation,expert
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,182,15,quotation: ICOMOS advisory body evaluation,expert
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,183,15,quotation: ICOMOS advisory body evaluation,expert
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,184,15,quotation: ICOMOS advisory body evaluation,expert
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,185,15,quotation: ICOMOS advisory body evaluation,expert
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,186,15,quotation: ICOMOS advisory body evaluation,expert
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,187,15,quotation: ICOMOS advisory body evaluation,expert
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,188,15,quotation: ICOMOS advisory body evaluation,expert
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,189,15,quotation: ICOMOS advisory body evaluation,expert
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,190,15,quotation: World Heritage Committee decision,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,191,15,quotation: World Heritage Committee decision,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,192,15,quotation: ICOMOS advisory body evaluation,expert
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,193,15,quotation: ICOMOS advisory body evaluation,expert
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,194,15,quotation: World Heritage Committee decision,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,195,15,quotation: World Heritage Committee decision,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,196,15,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,197,16,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,198,16,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,199,16,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,200,16,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,201,16,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,202,16,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,203,16,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,204,16,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,205,16,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,206,16,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,207,16,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,208,16,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,209,16,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,210,16,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,211,16,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,212,16,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,213,17,quotation: World Heritage Committee decision,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,214,17,quotation: ICOMOS advisory body evaluation,expert
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,215,17,quotation: ICOMOS advisory body evaluation,expert
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,216,17,quotation: ICOMOS advisory body evaluation,expert
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,217,17,quotation: ICOMOS advisory body evaluation,expert
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,218,17,quotation: World Heritage Committee decision,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,219,17,quotation: ICOMOS advisory body evaluation,expert
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,220,17,quotation: ICOMOS advisory body evaluation,expert
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,221,17,quotation: ICOMOS advisory body evaluation,expert
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,222,17,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,223,17,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,224,17,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,225,17,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,226,17,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,227,17,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,228,17,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,229,17,quotation: ICOMOS advisory body evaluation,expert
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,231,18,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,232,18,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,233,18,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,234,18,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,235,18,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,236,18,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,237,18,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,238,18,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,239,18,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,240,18,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,241,18,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,243,18,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,244,18,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,245,18,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,246,18,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,247,18,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,248,18,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,249,18,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,250,18,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,252,19,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,253,19,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,254,19,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,255,20,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,256,20,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,257,20,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,258,20,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,259,20,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,260,21,quotation: ICOMOS advisory body evaluation,expert
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,261,21,quotation: ICOMOS advisory body evaluation,expert
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,262,21,quotation: ICOMOS advisory body evaluation,expert
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,263,21,quotation: ICOMOS advisory body evaluation,expert
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,264,21,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,265,21,quotation: ICOMOS advisory body evaluation,expert
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,266,21,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,267,21,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,268,21,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,269,21,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,270,21,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,271,21,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,272,21,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,273,21,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,274,21,quotation: nomination file,authority
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,275,21,quotation: ICOMOS advisory body evaluation,expert
+5_P_2011_BM_YV,HEVA-22A9BD5782A8,276,21,quotation: ICOMOS advisory body evaluation,expert
