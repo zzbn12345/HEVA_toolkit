@@ -98,6 +98,40 @@ def split_examples(examples, seed: int) -> dict[str, list]:
     return parts
 
 
+HELD_OUT_PARTITIONS = (("train", 0.9), ("validation", 0.1))
+
+
+def leave_collection_out(examples, test_collection: str, seed: int) -> dict[str, list]:
+    """Hold one collection out as the test set, to test on an unseen heritage case.
+
+    Every other collection is split 90/10 into training and validation with iterative
+    stratification, per collection, so validation never sees the held-out case either.
+    """
+    collections: dict[str, list] = {}
+    for example in examples:
+        collections.setdefault(getattr(example, "collection", ""), []).append(example)
+    if test_collection not in collections:
+        raise ValueError(
+            f"No collection '{test_collection}'; choose from {', '.join(sorted(collections))}."
+        )
+    assignment = {example.example_id: "test" for example in collections.pop(test_collection)}
+    for name in sorted(collections):
+        assignment.update(
+            iterative_stratification(
+                [(example.example_id, example.values) for example in collections[name]],
+                partitions=HELD_OUT_PARTITIONS,
+                seed=seed,
+            )
+        )
+    parts = {name: [e for e in examples if assignment[e.example_id] == name] for name in PARTITIONS}
+    empty = [name for name, part in parts.items() if not part]
+    if empty:
+        raise ValueError(
+            f"Holding out '{test_collection}' leaves {', '.join(empty)} empty."
+        )
+    return parts
+
+
 def split_summary(parts: dict[str, list]) -> dict:
     return {
         name: {

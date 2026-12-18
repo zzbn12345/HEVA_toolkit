@@ -8,6 +8,12 @@ thresholds; T2: most probable tag vs. tuned thresholds) are compared with the pa
 bootstrap test (Berg-Kirkpatrick, Burkett & Klein, 2012), and p-values within a family of
 tests are adjusted with Holm (1979). On validation, where the thresholds were tuned, only
 confidence intervals are computed.
+
+``compare_systems`` instead compares systems with each other, e.g. two encoders or an
+encoder and a prompted LLM, under the rules the paper reports (T1: threshold 0.5; T2: most
+probable tag). Runs are paired by text id, a system with several seeds is scored by the
+mean over its runs, and the p-values of all comparisons and overall metrics in one call form
+one Holm family.
 """
 
 from __future__ import annotations
@@ -28,6 +34,7 @@ from .metrics import (
     summarize_multilabel,
     token_example_counts,
 )
+from .training_io import recorded_path
 
 DEFAULT_RESAMPLES = 1000
 # Metrics where a lower value is better; differences are reported as tuned minus untuned.
@@ -116,6 +123,19 @@ def holm(p_values: dict[str, float]) -> dict[str, float]:
     return adjusted
 
 
+def _paired_test(delta: float, deltas: list[float], metric: str) -> dict:
+    """Two-sided paired bootstrap test of an observed difference (Berg-Kirkpatrick et al.,
+    2012): the share of resampled differences that deviate from the observed difference by at
+    least the observed difference itself, with add-one smoothing so it is never exactly 0."""
+    extreme = sum(abs(d - delta) >= abs(delta) for d in deltas)
+    return {
+        "difference": delta,
+        "difference_ci95": [_percentile(sorted(deltas), 0.025), _percentile(sorted(deltas), 0.975)],
+        "p_value": (extreme + 1) / (len(deltas) + 1),
+        "lower_is_better": metric in LOWER_IS_BETTER,
+    }
+
+
 def bootstrap(
     rules: dict[str, list],
     metric_fn: Callable[[Sequence], dict[str, float]],
@@ -162,15 +182,11 @@ def bootstrap(
         first, second = compare
         tests = {}
         for metric in observed[first]:
-            delta = observed[first][metric] - observed[second][metric]
-            deltas = [a - b for a, b in zip(samples[first][metric], samples[second][metric])]
-            extreme = sum(abs(d - delta) >= abs(delta) for d in deltas)
-            tests[metric] = {
-                "difference": delta,
-                "difference_ci95": [_percentile(sorted(deltas), 0.025), _percentile(sorted(deltas), 0.975)],
-                "p_value": (extreme + 1) / (resamples + 1),
-                "lower_is_better": metric in LOWER_IS_BETTER,
-            }
+            tests[metric] = _paired_test(
+                observed[first][metric] - observed[second][metric],
+                [a - b for a, b in zip(samples[first][metric], samples[second][metric])],
+                metric,
+            )
         for family in (
             [m for m in tests if "/f1/" not in m and not m.startswith("f1/")],
             [m for m in tests if "/f1/" in m or m.startswith("f1/")],
@@ -221,3 +237,125 @@ def analyse_run(
         json.dumps(result, indent=2, ensure_ascii=False) + "\n", encoding="utf-8"
     )
     return result
+
+
+# --- Comparisons between systems -------------------------------------------------------
+
+
+def _read_predictions(run_dir: Path, split: str) -> list[dict]:
+    path = run_dir / f"{split}_predictions.jsonl"
+    if not path.exists():
+        raise ValueError(f"{run_dir}: {path.name} not found.")
+    rows = [json.loads(line) for line in path.read_text(encoding="utf-8").splitlines() if line.strip()]
+    if not rows:
+        raise ValueError(f"{run_dir}: {path.name} is empty.")
+    return rows
+
+
+def _reported_rule_rows(predictions: list[dict]) -> tuple[str, dict[str, object]]:
+    """Per-text counts under the rule the paper reports, keyed by text id.
+
+    T1 predicts a value when its probability reaches 0.5 (prompted models and the pipeline
+    store 0 or 1), T2 takes the most probable tag, or the only tags a run saved.
+    """
+    if "probabilities" in predictions[0]:
+        return "t1", {
+            row["id"]: multilabel_example_counts(
+                encode_values(row["gold"]),
+                encode_values([v for v, p in row["probabilities"].items() if p >= 0.5]),
+            )
+            for row in predictions
+        }
+    key = "predicted_argmax" if all("predicted_argmax" in row for row in predictions) else "predicted"
+    return "t2", {
+        row["id"]: {kind: counter(row["gold"], row[key]) for kind, counter in T2_COUNTERS.items()}
+        for row in predictions
+    }
+
+
+def _overall(metrics: dict[str, float]) -> dict[str, float]:
+    return {m: v for m, v in metrics.items() if "/f1/" not in m and not m.startswith("f1/")}
+
+
+def compare_systems(
+    systems: dict[str, list[Path]],
+    pairs: Sequence[tuple[str, str]],
+    resamples: int = DEFAULT_RESAMPLES,
+    seed: int = 13,
+    split: str = "test",
+) -> dict:
+    """Paired bootstrap tests between systems, each given by one or more run folders.
+
+    Every resample draws the same texts for all runs, and a system's score on a resample is
+    the mean over its runs. Each pair (first, second) is tested on the overall metrics, as
+    first minus second, and Holm's correction is applied over all tests of the call.
+    """
+    tasks, runs = set(), {}
+    for name, run_dirs in systems.items():
+        runs[name] = []
+        for run_dir in run_dirs:
+            task, by_id = _reported_rule_rows(_read_predictions(run_dir, split))
+            tasks.add(task)
+            runs[name].append((run_dir, by_id))
+    if len(tasks) != 1:
+        raise ValueError("All runs must belong to the same task.")
+    task = tasks.pop()
+    ids = sorted(next(iter(runs.values()))[0][1])
+    for name, system_runs in runs.items():
+        for run_dir, by_id in system_runs:
+            if sorted(by_id) != ids:
+                raise ValueError(f"{run_dir}: not scored on the same texts as the other runs.")
+    rows = {name: [[by_id[i] for i in ids] for _, by_id in system_runs] for name, system_runs in runs.items()}
+    metric_fn = _t1_metrics if task == "t1" else _t2_metrics
+
+    def mean_scores(system_rows: list[list]) -> dict[str, float]:
+        scores = [_overall(metric_fn(run_rows)) for run_rows in system_rows]
+        return {m: sum(s[m] for s in scores) / len(scores) for m in scores[0]}
+
+    n = len(ids)
+    rng = random.Random(seed)
+    observed = {name: mean_scores(system_rows) for name, system_rows in rows.items()}
+    samples = {name: {m: [] for m in observed[name]} for name in rows}
+    for _ in range(resamples):
+        weights = Counter(rng.randrange(n) for _ in range(n))
+        for name, system_rows in rows.items():
+            for m, value in mean_scores([_expand(r, weights) for r in system_rows]).items():
+                samples[name][m].append(value)
+
+    tests = {}
+    for first, second in pairs:
+        tests[f"{first} minus {second}"] = {
+            m: _paired_test(
+                observed[first][m] - observed[second][m],
+                [a - b for a, b in zip(samples[first][m], samples[second][m])],
+                m,
+            )
+            for m in observed[first]
+        }
+    adjusted = holm({(pair, m): test["p_value"] for pair, by_m in tests.items() for m, test in by_m.items()})
+    for (pair, m), p in adjusted.items():
+        tests[pair][m]["p_holm"] = p
+
+    return {
+        "task": task,
+        "split": split,
+        "examples": n,
+        "resamples": resamples,
+        "seed": seed,
+        "systems": {
+            name: {
+                m: {
+                    "value": observed[name][m],
+                    "runs": len(rows[name]),
+                    "ci95": [_percentile(sorted(v), 0.025), _percentile(sorted(v), 0.975)],
+                }
+                for m, v in samples[name].items()
+            }
+            for name in rows
+        },
+        "runs": {
+            name: [recorded_path(run_dir) for run_dir, _ in system_runs]
+            for name, system_runs in runs.items()
+        },
+        "tests": tests,
+    }

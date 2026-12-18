@@ -8,7 +8,7 @@ from pathlib import Path
 import pytest
 
 from heva.baselines.labels import VALUES
-from heva.baselines.significance import analyse_run, holm
+from heva.baselines.significance import analyse_run, compare_systems, holm
 
 
 def write_predictions(run_dir: Path, rows: list[dict]) -> None:
@@ -102,3 +102,106 @@ def test_t2_compares_tuned_with_argmax(tmp_path: Path) -> None:
     assert tests["exact/micro_f1"]["difference"] == 1.0
     assert 0 < tests["overlap/micro_f1"]["p_value"] <= 1
     assert tests["token/micro_f1"]["difference"] > 0
+
+
+# --- Paired comparisons between systems ------------------------------------------------
+
+
+def t1_run(run_dir: Path, above_half: list[list[str]], gold: list[str] | None = None) -> Path:
+    """A T1 run whose text i has the values above_half[i] at probability 0.9."""
+    rows = []
+    for index, values in enumerate(above_half):
+        row = t1_row(gold or ["social"], [], values)
+        rows.append({**row, "id": f"text-{index}"})
+    write_predictions(run_dir, rows)
+    return run_dir
+
+
+def test_a_better_system_is_significant_at_the_reported_threshold(tmp_path: Path) -> None:
+    right = t1_run(tmp_path / "right", [["social"]] * 40)
+    wrong = t1_run(tmp_path / "wrong", [["age"]] * 40)
+
+    result = compare_systems({"A": [right], "B": [wrong]}, [("A", "B")], resamples=200)
+
+    test = result["tests"]["A minus B"]["micro_f1"]
+    assert result["task"] == "t1"
+    assert result["systems"]["A"]["micro_f1"]["value"] == 1.0
+    assert test["difference"] == 1.0
+    assert test["p_value"] < 0.01
+
+
+def test_runs_are_recorded_relative_to_the_working_directory(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    right = t1_run(tmp_path / "results" / "right", [["social"]] * 20)
+    wrong = t1_run(tmp_path / "results" / "wrong", [["age"]] * 20)
+    monkeypatch.chdir(tmp_path)
+
+    result = compare_systems({"A": [right], "B": [wrong]}, [("A", "B")], resamples=10)
+
+    assert result["runs"] == {"A": ["results/right"], "B": ["results/wrong"]}
+
+
+def test_a_system_with_several_seeds_is_scored_by_their_mean(tmp_path: Path) -> None:
+    right = t1_run(tmp_path / "right", [["social"]] * 20)
+    empty = t1_run(tmp_path / "empty", [[]] * 20)
+
+    result = compare_systems({"seeds": [right, empty], "one": [right]}, [("seeds", "one")],
+                             resamples=50)
+
+    assert result["systems"]["seeds"]["micro_f1"]["value"] == 0.5
+    assert result["systems"]["seeds"]["micro_f1"]["runs"] == 2
+    assert result["tests"]["seeds minus one"]["micro_f1"]["difference"] == -0.5
+
+
+def test_runs_are_paired_by_text_id_not_by_order(tmp_path: Path) -> None:
+    values = [["social"], ["age"], []] * 10
+    first = t1_run(tmp_path / "first", values)
+    second = tmp_path / "second"
+    rows = (first / "test_predictions.jsonl").read_text(encoding="utf-8").splitlines()
+    second.mkdir()
+    (second / "test_predictions.jsonl").write_text("\n".join(reversed(rows)) + "\n", encoding="utf-8")
+
+    result = compare_systems({"A": [first], "B": [second]}, [("A", "B")], resamples=50)
+
+    test = result["tests"]["A minus B"]["micro_f1"]
+    assert test["difference"] == 0.0
+    assert test["p_value"] == 1.0
+
+
+def test_runs_on_different_texts_cannot_be_compared(tmp_path: Path) -> None:
+    first = t1_run(tmp_path / "first", [["social"]] * 10)
+    second = t1_run(tmp_path / "second", [["social"]] * 9)
+
+    with pytest.raises(ValueError, match="same texts"):
+        compare_systems({"A": [first], "B": [second]}, [("A", "B")], resamples=10)
+
+
+def test_holm_covers_every_comparison_and_overall_metric(tmp_path: Path) -> None:
+    a = t1_run(tmp_path / "a", [["social"]] * 30)
+    b = t1_run(tmp_path / "b", [["age"]] * 30)
+    c = t1_run(tmp_path / "c", [["social", "age"]] * 30)
+
+    result = compare_systems({"A": [a], "B": [b], "C": [c]}, [("A", "B"), ("A", "C")],
+                             resamples=100)
+
+    tests = [test for pair in result["tests"].values() for test in pair.values()]
+    assert set(result["tests"]["A minus C"]) == {"micro_f1", "macro_f1", "hamming_loss", "jaccard"}
+    assert len(tests) == 8
+    assert all(test["p_holm"] >= test["p_value"] for test in tests)
+    assert min(test["p_holm"] for test in tests) == pytest.approx(
+        min(1.0, 8 * min(test["p_value"] for test in tests))
+    )
+
+
+def test_t2_systems_are_compared_on_the_most_probable_tags(tmp_path: Path) -> None:
+    rows = [{"id": f"s{index}", "tokens": ["a", "b"], "gold": ["B-age", "I-age"],
+             "predicted": ["O", "O"], "predicted_argmax": ["B-age", "I-age"]} for index in range(20)]
+    write_predictions(tmp_path / "argmax", rows)
+    write_predictions(tmp_path / "none", [{**row, "predicted_argmax": ["O", "O"]} for row in rows])
+
+    result = compare_systems({"A": [tmp_path / "argmax"], "B": [tmp_path / "none"]}, [("A", "B")],
+                             resamples=50)
+
+    assert result["task"] == "t2"
+    assert result["tests"]["A minus B"]["exact/micro_f1"]["difference"] == 1.0
