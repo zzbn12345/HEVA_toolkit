@@ -25,13 +25,11 @@ from .training import (
     TrainingConfig,
     batches,
     effective_max_length,
-    new_run_dir,
     optimizer_and_scheduler,
     resolve_device,
     set_seed,
-    write_json,
-    write_jsonl,
 )
+from .training_io import new_run_dir, write_json, write_jsonl
 
 IGNORE = -100
 

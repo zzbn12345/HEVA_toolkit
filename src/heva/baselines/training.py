@@ -1,12 +1,9 @@
-"""Shared fine-tuning utilities for the T1 and T2 mBERT baselines (requires torch)."""
+"""Shared fine-tuning utilities for the T1 and T2 encoder baselines (requires torch)."""
 
 from __future__ import annotations
 
-import json
 import random
 from dataclasses import asdict, dataclass
-from datetime import datetime
-from pathlib import Path
 
 import torch
 from transformers import get_linear_schedule_with_warmup
@@ -32,6 +29,9 @@ class TrainingConfig:
     # varying ``seed`` repeats training on the same split.
     split_seed: int | None = None
     device: str = "auto"
+    # Collection held out as the test set (leave-one-collection-out); None for the
+    # usual 70/10/20 split of every collection.
+    test_collection: str | None = None
 
     @property
     def effective_split_seed(self) -> int:
@@ -112,19 +112,3 @@ def optimizer_and_scheduler(model, config: TrainingConfig, steps: int):
 def snapshot(model) -> dict:
     """Copy weights to CPU so the best epoch survives later updates."""
     return {key: value.detach().to("cpu", copy=True) for key, value in model.state_dict().items()}
-
-
-def new_run_dir(output_dir: Path, task: str) -> Path:
-    run_dir = output_dir / task / datetime.now().strftime("%Y%m%d-%H%M%S")
-    run_dir.mkdir(parents=True, exist_ok=False)
-    return run_dir
-
-
-def write_json(path: Path, data) -> None:
-    path.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
-
-
-def write_jsonl(path: Path, rows) -> None:
-    with path.open("w", encoding="utf-8") as handle:
-        for row in rows:
-            handle.write(json.dumps(row, ensure_ascii=False) + "\n")
