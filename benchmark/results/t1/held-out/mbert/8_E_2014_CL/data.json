@@ -1,0 +1,82 @@
+{
+  "load_report": {
+    "files": [
+      "data/heva/3_P_2011_AS/heva-annotations.json",
+      "data/heva/4_P_2011_RB_RF/heva-annotations.json",
+      "data/heva/5_P_2011_BM_YV/heva-annotations.json",
+      "data/structured/2_A_2025_Mastermind.xlsx",
+      "data/structured/excels combined dataset.xlsx"
+    ],
+    "skipped": {},
+    "merged_duplicates": 1044,
+    "conflicting_duplicates": 36,
+    "dropped_duplicate_spans": 0,
+    "overlapping_spans_flattened": 0,
+    "unknown_value_codes": {}
+  },
+  "split": {
+    "train": {
+      "examples": 4313,
+      "without_values": 1083,
+      "collections": {
+        "1_E_2024_MF": 2497,
+        "2_A_2025_Mastermind": 271,
+        "3_P_2011_AS": 636,
+        "4_P_2011_RB_RF": 26,
+        "5_P_2011_BM_YV": 201,
+        "6_E_2026_QL": 342,
+        "7_E_2023_EL": 340
+      },
+      "values": {
+        "ecological": 1112,
+        "social": 789,
+        "economic": 759,
+        "historic": 711,
+        "aesthetical": 555,
+        "age": 479,
+        "scientific": 315,
+        "political": 314
+      }
+    },
+    "validation": {
+      "examples": 479,
+      "without_values": 124,
+      "collections": {
+        "1_E_2024_MF": 278,
+        "2_A_2025_Mastermind": 30,
+        "3_P_2011_AS": 70,
+        "4_P_2011_RB_RF": 2,
+        "5_P_2011_BM_YV": 23,
+        "6_E_2026_QL": 38,
+        "7_E_2023_EL": 38
+      },
+      "values": {
+        "ecological": 123,
+        "social": 86,
+        "economic": 85,
+        "historic": 78,
+        "aesthetical": 62,
+        "age": 53,
+        "political": 34,
+        "scientific": 33
+      }
+    },
+    "test": {
+      "examples": 488,
+      "without_values": 0,
+      "collections": {
+        "8_E_2014_CL": 488
+      },
+      "values": {
+        "social": 259,
+        "ecological": 215,
+        "scientific": 177,
+        "aesthetical": 172,
+        "historic": 162,
+        "age": 146,
+        "economic": 76,
+        "political": 65
+      }
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "model": "qwen3.5:9b",
+  "shots": 8,
+  "seed": 13,
+  "temperature": 0.0,
+  "context_length": 8192,
+  "host": "http://localhost:11434",
+  "split": "validation",
+  "test_collection": null,
+  "task": "t1",
+  "kind": "llm"
+}

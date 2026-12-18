@@ -1,14 +1,17 @@
-"""Load baseline training data from HEVA Data Packages, structured spreadsheets and
-Atlas.ti CSV exports.
+"""Load baseline training data from HEVA Data Packages, structured spreadsheets,
+Atlas.ti CSV exports and Atlas.ti span files.
 
 Expected layout under the data directory (every part optional)::
 
     <data_dir>/heva/**/heva-annotations.json   (or heva-annotations.csv)
     <data_dir>/structured/*.xlsx | *.csv        (52-column HEVA spreadsheet format)
     <data_dir>/atlasti/*.csv
+    <data_dir>/atlasti_spans/<collection>.json  (sentence spans from Atlas.ti codes)
 
 HEVA packages feed T1 (sentence values) and T2 (BIO spans). Structured spreadsheets and
 Atlas.ti quotations only feed T1: they carry values for whole texts, not token spans.
+Atlas.ti span files only feed T2: they split quotations that already feed T1 into
+sentences, and their spans come from the Atlas.ti codes, not from the HEVA app's review.
 Every example records its collection, so splits and scores can be made per collection.
 """
 
@@ -23,6 +26,7 @@ from dataclasses import dataclass, field
 from pathlib import Path
 
 from .labels import VALUES, normalize_value
+from .training_io import recorded_path
 
 HEVA_JSON = "heva-annotations.json"
 HEVA_CSV = "heva-annotations.csv"
@@ -77,6 +81,11 @@ class LoadReport:
     skipped: dict[str, int] = field(default_factory=dict)
     merged_duplicates: int = 0
     conflicting_duplicates: int = 0
+    # T2: spans of a duplicate copy dropped because their words were already tagged.
+    dropped_duplicate_spans: int = 0
+    # T2: annotated spans with no BIO span of their own, because they overlap a span of
+    # another value in the same sentence and BIO gives each word one tag.
+    overlapping_spans_flattened: int = 0
     unknown_value_codes: dict[str, int] = field(default_factory=dict)
 
     def skip(self, reason: str) -> None:
@@ -88,6 +97,8 @@ class LoadReport:
             "skipped": self.skipped,
             "merged_duplicates": self.merged_duplicates,
             "conflicting_duplicates": self.conflicting_duplicates,
+            "dropped_duplicate_spans": self.dropped_duplicate_spans,
+            "overlapping_spans_flattened": self.overlapping_spans_flattened,
             "unknown_value_codes": self.unknown_value_codes,
         }
 
@@ -156,7 +167,7 @@ def load_heva_records(root: Path, report: LoadReport) -> tuple[list[T1Example], 
     t1, t2 = [], []
     seen_ids = set()
     for path in find_heva_package_files(root):
-        report.files.append(str(path))
+        report.files.append(recorded_path(path))
         # The package folder directly under heva/ names the collection.
         collection = path.parent.relative_to(root).parts[0] if path.parent != root else root.name
         records = _read_heva_json(path) if path.suffix == ".json" else _read_heva_csv(path)
@@ -183,6 +194,8 @@ def load_heva_records(root: Path, report: LoadReport) -> tuple[list[T1Example], 
                 continue
 
             document = str(record.get("document_id"))
+            entities = record.get("entities") or []
+            report.overlapping_spans_flattened += max(0, len(entities) - len(_spans(tags)))
             text = (record.get("curated_sentence") or record.get("sentence") or "").strip()
             if text:
                 t1.append(
@@ -269,8 +282,78 @@ def load_atlasti_records(root: Path, report: LoadReport) -> list[T1Example]:
         return []
     examples = []
     for path in sorted(root.rglob("*.csv")):
-        report.files.append(str(path))
+        report.files.append(recorded_path(path))
         examples.extend(read_atlasti_csv(path, report))
+    return examples
+
+
+# --- Atlas.ti span files ----------------------------------------------------------------
+
+
+def _drop_punctuation_spans(tokens, tags: tuple[str, ...], report: LoadReport) -> tuple[str, ...]:
+    """Reset spans made only of punctuation to ``O``.
+
+    Cutting a quotation into sentences can leave a stray character on the wrong side of
+    a sentence boundary, e.g. a quotation's opening quote mark at the end of the previous
+    sentence, whose span then covers only that mark. The coded passage itself lies in the
+    neighbouring sentence, which keeps its span.
+    """
+    tags = list(tags)
+    for start, end, _ in _spans(tuple(tags)):
+        if not any(char.isalnum() for token in tokens[start:end] for char in token):
+            tags[start:end] = ["O"] * (end - start)
+            report.skip("atlasti_spans_punctuation_span")
+    return tuple(tags)
+
+
+def read_atlasti_spans(path: Path, report: LoadReport) -> list[T2Example]:
+    """Read one Atlas.ti span file: a JSON list of tokenized sentences with BIO tags.
+
+    The spans were converted from the Atlas.ti codes outside the HEVA app, so they carry
+    no colour mapping or review provenance. The file name gives the collection, so that
+    the sentences share a collection with the quotations the collection gives T1.
+    Spans of punctuation only are conversion spillover and are removed, and a sentence
+    left without any span is skipped, as T2 keeps only sentences with a span.
+    """
+    records = json.loads(path.read_text(encoding="utf-8"))
+    if not isinstance(records, list):
+        raise ValueError(f"{path}: expected a JSON list of sentence records.")
+    examples = []
+    for record in records:
+        tokens = record.get("tokens") or []
+        tags = _canonical_tags(record.get("ner_tags") or [], report)
+        if tags is None:
+            continue
+        if not tokens or len(tokens) != len(tags):
+            report.skip("tokens_tags_length_mismatch")
+            continue
+        tags = _drop_punctuation_spans(tokens, tags, report)
+        if all(tag == "O" for tag in tags):
+            # Its only span was spillover from a neighbouring sentence (see above).
+            report.skip("atlasti_spans_sentence_without_span")
+            continue
+        entities = record.get("entities") or []
+        report.overlapping_spans_flattened += max(0, len(entities) - len(_spans(tags)))
+        examples.append(
+            T2Example(
+                f"atlasti_spans:{path.stem}:{record.get('sentence_id')}",
+                tuple(tokens),
+                tags,
+                str(record.get("document", "")).strip(),
+                path.stem,
+            )
+        )
+    return examples
+
+
+def load_atlasti_span_records(root: Path, report: LoadReport) -> list[T2Example]:
+    """Read every Atlas.ti span file (``*.json``) under ``root``."""
+    if not root.is_dir():
+        return []
+    examples = []
+    for path in sorted(root.glob("*.json")):
+        report.files.append(recorded_path(path))
+        examples.extend(read_atlasti_spans(path, report))
     return examples
 
 
@@ -375,7 +458,7 @@ def load_structured_records(root: Path, report: LoadReport) -> list[T1Example]:
     for path in sorted(root.rglob("*")):
         if path.suffix.lower() not in (".xlsx", ".csv") or path.name.startswith(("~$", ".")):
             continue
-        report.files.append(str(path))
+        report.files.append(recorded_path(path))
         examples.extend(read_structured_file(path, report))
     return examples
 
@@ -444,6 +527,7 @@ def deduplicate_t2(examples: list[T2Example], report: LoadReport) -> list[T2Exam
                 tags[start:end] = [f"B-{value}"] + [f"I-{value}"] * (end - start - 1)
             elif covered != [f"B-{value}"] + [f"I-{value}"] * (end - start - 1):
                 conflict = True
+                report.dropped_duplicate_spans += 1
         if conflict:
             report.conflicting_duplicates += 1
         kept[example.tokens] = T2Example(
@@ -463,4 +547,5 @@ def load_t1_dataset(data_dir: Path) -> tuple[list[T1Example], LoadReport]:
 def load_t2_dataset(data_dir: Path) -> tuple[list[T2Example], LoadReport]:
     report = LoadReport()
     _, heva_t2 = load_heva_records(data_dir / "heva", report)
-    return deduplicate_t2(heva_t2, report), report
+    atlasti_spans = load_atlasti_span_records(data_dir / "atlasti_spans", report)
+    return deduplicate_t2(heva_t2 + atlasti_spans, report), report

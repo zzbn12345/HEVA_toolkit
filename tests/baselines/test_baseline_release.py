@@ -29,18 +29,26 @@ COLLECTION = "1_P_2020_XX"
 
 @pytest.fixture()
 def release(tmp_path: Path) -> dict[str, Path]:
-    """Raw inputs and published split files for a small dataset."""
+    """Raw inputs and published split files for a small dataset.
+
+    The encoder runs sit in ``results/<task>/<encoder>/seed<n>/``, as in the repository, and
+    a held-out run with another split sits beside them, as in ``held-out/<encoder>/``.
+    """
     data = tmp_path / "data"
     write_package_json(data / "heva" / COLLECTION)
     results = tmp_path / "results"
     for task, loader in (("t1", load_t1_dataset), ("t2", load_t2_dataset)):
         examples, _ = loader(data)
         parts = split_examples(examples, RELEASED_SPLIT_SEED)
-        for run in ("run-a", "run-b"):
+        for run in ("mbert/seed13", "xlmr/seed13"):
             (results / task / run).mkdir(parents=True)
             (results / task / run / "split.json").write_text(
                 json.dumps({name: [e.example_id for e in part] for name, part in parts.items()})
             )
+        held_out = results / task / "held-out" / "mbert" / COLLECTION
+        held_out.mkdir(parents=True)
+        (held_out / "split.json").write_text(json.dumps(
+            {"train": [], "validation": [], "test": [e.example_id for e in examples]}))
     return {"data": data, "results": results, "benchmark": tmp_path / "benchmark"}
 
 
@@ -69,7 +77,7 @@ def test_released_split_round_trips_the_published_split(release, task, loader) -
 
 
 def test_export_refuses_a_split_that_does_not_match_the_inputs(release) -> None:
-    for path in (release["results"] / "t2").glob("*/split.json"):
+    for path in (release["results"] / "t2").glob("*/seed*/split.json"):
         split = json.loads(path.read_text())
         split["test"].append("heva:UNKNOWN:1")
         path.write_text(json.dumps(split))
@@ -80,7 +88,7 @@ def test_export_refuses_a_split_that_does_not_match_the_inputs(release) -> None:
 
 
 def test_export_refuses_runs_with_different_splits(release) -> None:
-    path = release["results"] / "t1" / "run-b" / "split.json"
+    path = release["results"] / "t1" / "xlmr" / "seed13" / "split.json"
     split = json.loads(path.read_text())
     split["train"], split["test"] = split["test"], split["train"]
     path.write_text(json.dumps(split))
@@ -120,10 +128,26 @@ def test_published_reference_tables_agree() -> None:
         assert all(document["document_id"] for document in listed) == (row["format"] == "P")
 
 
+def test_every_unit_has_a_narrator() -> None:
+    documents = read_table("documents.csv")
+    narrators = read_table("narrators.csv")
+    kinds = {"authority", "expert", "public", "press"}
+
+    assert {row["narrator"] for row in documents} <= kinds | {"mixed"}
+    assert {row["narrator"] for row in narrators} <= kinds
+    mixed = {row["document_id"] for row in documents if row["narrator"] == "mixed"}
+    assert {row["document_id"] for row in narrators} == mixed
+    for row in documents:
+        if row["narrator"] == "mixed":
+            listed = [n for n in narrators if n["document_id"] == row["document_id"]]
+            assert len(listed) == int(row["units"])
+            assert len({n["sentence_id"] for n in listed}) == len(listed)
+
+
 @pytest.mark.parametrize(
     "task,sizes",
     [("t1", {"train": 3696, "validation": 521, "test": 1063}),
-     ("t2", {"train": 680, "validation": 92, "test": 189})],
+     ("t2", {"train": 859, "validation": 117, "test": 244})],
 )
 def test_released_splits_match_the_published_runs(task: str, sizes: dict[str, int]) -> None:
     benchmark = ROOT / "benchmark"
@@ -133,7 +157,9 @@ def test_released_splits_match_the_published_runs(task: str, sizes: dict[str, in
     parts, _ = load_released_split(benchmark, task)
 
     assert {name: len(part) for name, part in parts.items()} == sizes
-    for path in (benchmark / "results" / task).glob("*/split.json"):
+    paths = list((benchmark / "results" / task).glob("*/seed*/split.json"))
+    assert len(paths) == 6  # mBERT and XLM-R, three seeds each
+    for path in paths:
         published = json.loads(path.read_text(encoding="utf-8"))
         assert {name: [e.example_id for e in part] for name, part in parts.items()} == published
 

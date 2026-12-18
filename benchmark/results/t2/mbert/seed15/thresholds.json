@@ -1,0 +1,10 @@
+{
+  "social": 0.4,
+  "economic": 0.9,
+  "political": 0.5,
+  "historic": 0.8,
+  "aesthetical": 0.9,
+  "scientific": 0.95,
+  "age": 0.8,
+  "ecological": 0.5
+}

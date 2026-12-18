@@ -1,0 +1,602 @@
+{
+  "test": {
+    "micro": {
+      "precision": 0.3242876526458616,
+      "recall": 0.5199419869470631,
+      "f1": 0.39944289693593316
+    },
+    "macro": {
+      "precision": 0.3919772708069121,
+      "recall": 0.5349014667187301,
+      "f1": 0.3992636749273257
+    },
+    "per_class": {
+      "social": {
+        "precision": 0.5035460992907801,
+        "recall": 0.6200873362445415,
+        "f1": 0.5557729941291586,
+        "support": 229
+      },
+      "economic": {
+        "precision": 0.5299145299145299,
+        "recall": 0.33695652173913043,
+        "f1": 0.4119601328903654,
+        "support": 184
+      },
+      "political": {
+        "precision": 0.5,
+        "recall": 0.4939759036144578,
+        "f1": 0.496969696969697,
+        "support": 83
+      },
+      "historic": {
+        "precision": 0.28687196110210694,
+        "recall": 0.9267015706806283,
+        "f1": 0.4381188118811882,
+        "support": 191
+      },
+      "aesthetical": {
+        "precision": 0.2765957446808511,
+        "recall": 0.6540880503144654,
+        "f1": 0.388785046728972,
+        "support": 159
+      },
+      "scientific": {
+        "precision": 0.166270783847981,
+        "recall": 0.6666666666666666,
+        "f1": 0.2661596958174905,
+        "support": 105
+      },
+      "age": {
+        "precision": 0.21428571428571427,
+        "recall": 0.3111111111111111,
+        "f1": 0.2537764350453172,
+        "support": 135
+      },
+      "ecological": {
+        "precision": 0.6583333333333333,
+        "recall": 0.2696245733788396,
+        "f1": 0.38256658595641646,
+        "support": 293
+      }
+    },
+    "classes_without_support": [],
+    "hamming_loss": 0.2535277516462841,
+    "jaccard_samples": 0.28747592169511266
+  },
+  "test_by_collection": {
+    "1_E_2024_MF": {
+      "examples": 555,
+      "micro": {
+        "precision": 0.1523809523809524,
+        "recall": 0.39344262295081966,
+        "f1": 0.2196796338672769
+      },
+      "macro": {
+        "precision": 0.18464380466975472,
+        "recall": 0.5831488308662222,
+        "f1": 0.20099345018682624
+      },
+      "per_class": {
+        "social": {
+          "precision": 0.20588235294117646,
+          "recall": 0.30434782608695654,
+          "f1": 0.2456140350877193,
+          "support": 46
+        },
+        "economic": {
+          "precision": 0.09090909090909091,
+          "recall": 0.04,
+          "f1": 0.05555555555555555,
+          "support": 50
+        },
+        "political": {
+          "precision": 0.1,
+          "recall": 1.0,
+          "f1": 0.18181818181818182,
+          "support": 1
+        },
+        "historic": {
+          "precision": 0.08547008547008547,
+          "recall": 1.0,
+          "f1": 0.15748031496062995,
+          "support": 30
+        },
+        "aesthetical": {
+          "precision": 0.1346938775510204,
+          "recall": 0.8461538461538461,
+          "f1": 0.23239436619718312,
+          "support": 39
+        },
+        "scientific": {
+          "precision": 0.1044776119402985,
+          "recall": 0.9459459459459459,
+          "f1": 0.1881720430107527,
+          "support": 37
+        },
+        "age": {
+          "precision": 0.12030075187969924,
+          "recall": 0.25396825396825395,
+          "f1": 0.16326530612244897,
+          "support": 63
+        },
+        "ecological": {
+          "precision": 0.6354166666666666,
+          "recall": 0.2747747747747748,
+          "f1": 0.3836477987421384,
+          "support": 222
+        }
+      },
+      "classes_without_support": [],
+      "hamming_loss": 0.30720720720720723,
+      "jaccard_samples": 0.16873444873444873
+    },
+    "2_A_2025_Mastermind": {
+      "examples": 60,
+      "micro": {
+        "precision": 0.40298507462686567,
+        "recall": 0.43548387096774194,
+        "f1": 0.41860465116279066
+      },
+      "macro": {
+        "precision": 0.3079044117647059,
+        "recall": 0.36904761904761907,
+        "f1": 0.320160742035742
+      },
+      "per_class": {
+        "social": {
+          "precision": 0.5882352941176471,
+          "recall": 0.6666666666666666,
+          "f1": 0.625,
+          "support": 15
+        },
+        "economic": {
+          "precision": 0.5,
+          "recall": 0.2857142857142857,
+          "f1": 0.36363636363636365,
+          "support": 14
+        },
+        "political": {
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6666666666666666,
+          "support": 1
+        },
+        "historic": {
+          "precision": 0.375,
+          "recall": 0.6,
+          "f1": 0.4615384615384615,
+          "support": 10
+        },
+        "aesthetical": {
+          "precision": 0.5,
+          "recall": 0.4,
+          "f1": 0.4444444444444445,
+          "support": 15
+        },
+        "scientific": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 4
+        },
+        "age": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 2
+        },
+        "ecological": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 1
+        }
+      },
+      "classes_without_support": [],
+      "hamming_loss": 0.15625,
+      "jaccard_samples": 0.3333333333333333
+    },
+    "3_P_2011_AS": {
+      "examples": 139,
+      "micro": {
+        "precision": 0.5151515151515151,
+        "recall": 0.46703296703296704,
+        "f1": 0.4899135446685879
+      },
+      "macro": {
+        "precision": 0.5634497821997823,
+        "recall": 0.4860081543988338,
+        "f1": 0.4271055394695385
+      },
+      "per_class": {
+        "social": {
+          "precision": 0.5945945945945946,
+          "recall": 0.5365853658536586,
+          "f1": 0.5641025641025641,
+          "support": 41
+        },
+        "economic": {
+          "precision": 0.8333333333333334,
+          "recall": 0.30612244897959184,
+          "f1": 0.44776119402985076,
+          "support": 49
+        },
+        "political": {
+          "precision": 0.7142857142857143,
+          "recall": 0.45454545454545453,
+          "f1": 0.5555555555555556,
+          "support": 33
+        },
+        "historic": {
+          "precision": 0.46153846153846156,
+          "recall": 0.8888888888888888,
+          "f1": 0.6075949367088607,
+          "support": 27
+        },
+        "aesthetical": {
+          "precision": 0.15384615384615385,
+          "recall": 0.5,
+          "f1": 0.23529411764705882,
+          "support": 8
+        },
+        "scientific": {
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6666666666666666,
+          "support": 3
+        },
+        "age": {
+          "precision": 0.25,
+          "recall": 0.07692307692307693,
+          "f1": 0.11764705882352941,
+          "support": 13
+        },
+        "ecological": {
+          "precision": 1.0,
+          "recall": 0.125,
+          "f1": 0.2222222222222222,
+          "support": 8
+        }
+      },
+      "classes_without_support": [],
+      "hamming_loss": 0.1591726618705036,
+      "jaccard_samples": 0.3881294964028777
+    },
+    "4_P_2011_RB_RF": {
+      "examples": 6,
+      "micro": {
+        "precision": 0.2727272727272727,
+        "recall": 0.3,
+        "f1": 0.28571428571428564
+      },
+      "macro": {
+        "precision": 0.21428571428571427,
+        "recall": 0.35714285714285715,
+        "f1": 0.2074829931972789
+      },
+      "per_class": {
+        "social": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 1
+        },
+        "economic": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 1
+        },
+        "political": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 3
+        },
+        "historic": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "f1": 0.2857142857142857,
+          "support": 1
+        },
+        "aesthetical": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666,
+          "support": 2
+        },
+        "scientific": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "f1": 0.5,
+          "support": 1
+        },
+        "age": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 0
+        },
+        "ecological": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 1
+        }
+      },
+      "classes_without_support": [
+        "age"
+      ],
+      "hamming_loss": 0.3125,
+      "jaccard_samples": 0.15
+    },
+    "5_P_2011_BM_YV": {
+      "examples": 49,
+      "micro": {
+        "precision": 0.3368421052631579,
+        "recall": 0.6037735849056604,
+        "f1": 0.4324324324324324
+      },
+      "macro": {
+        "precision": 0.3953562675070028,
+        "recall": 0.5329861111111112,
+        "f1": 0.3945154654815449
+      },
+      "per_class": {
+        "social": {
+          "precision": 0.47058823529411764,
+          "recall": 0.6666666666666666,
+          "f1": 0.5517241379310345,
+          "support": 12
+        },
+        "economic": {
+          "precision": 0.6666666666666666,
+          "recall": 0.2222222222222222,
+          "f1": 0.3333333333333333,
+          "support": 9
+        },
+        "political": {
+          "precision": 0.6666666666666666,
+          "recall": 0.5,
+          "f1": 0.5714285714285715,
+          "support": 4
+        },
+        "historic": {
+          "precision": 0.25,
+          "recall": 0.9,
+          "f1": 0.391304347826087,
+          "support": 10
+        },
+        "aesthetical": {
+          "precision": 0.4375,
+          "recall": 0.875,
+          "f1": 0.5833333333333334,
+          "support": 8
+        },
+        "scientific": {
+          "precision": 0.07142857142857142,
+          "recall": 0.5,
+          "f1": 0.125,
+          "support": 2
+        },
+        "age": {
+          "precision": 0.6,
+          "recall": 0.6,
+          "f1": 0.6,
+          "support": 5
+        },
+        "ecological": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 3
+        }
+      },
+      "classes_without_support": [],
+      "hamming_loss": 0.21428571428571427,
+      "jaccard_samples": 0.3469387755102041
+    },
+    "6_E_2026_QL": {
+      "examples": 76,
+      "micro": {
+        "precision": 0.5668016194331984,
+        "recall": 0.8383233532934131,
+        "f1": 0.6763285024154589
+      },
+      "macro": {
+        "precision": 0.5118188932447946,
+        "recall": 0.7576984421983699,
+        "f1": 0.6023661231644425
+      },
+      "per_class": {
+        "social": {
+          "precision": 0.5223880597014925,
+          "recall": 1.0,
+          "f1": 0.6862745098039216,
+          "support": 35
+        },
+        "economic": {
+          "precision": 0.4827586206896552,
+          "recall": 0.6086956521739131,
+          "f1": 0.5384615384615384,
+          "support": 23
+        },
+        "political": {
+          "precision": 0.65,
+          "recall": 0.7647058823529411,
+          "f1": 0.7027027027027027,
+          "support": 17
+        },
+        "historic": {
+          "precision": 0.7894736842105263,
+          "recall": 0.9574468085106383,
+          "f1": 0.8653846153846154,
+          "support": 47
+        },
+        "aesthetical": {
+          "precision": 0.6153846153846154,
+          "recall": 0.8275862068965517,
+          "f1": 0.7058823529411765,
+          "support": 29
+        },
+        "scientific": {
+          "precision": 0.2727272727272727,
+          "recall": 0.6,
+          "f1": 0.37499999999999994,
+          "support": 5
+        },
+        "age": {
+          "precision": 0.25,
+          "recall": 0.5454545454545454,
+          "f1": 0.34285714285714286,
+          "support": 11
+        },
+        "ecological": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 0
+        }
+      },
+      "classes_without_support": [
+        "ecological"
+      ],
+      "hamming_loss": 0.22039473684210525,
+      "jaccard_samples": 0.49291979949874687
+    },
+    "7_E_2023_EL": {
+      "examples": 76,
+      "micro": {
+        "precision": 0.6629213483146067,
+        "recall": 0.7375,
+        "f1": 0.698224852071006
+      },
+      "macro": {
+        "precision": 0.6231105252274607,
+        "recall": 0.6612093622963188,
+        "f1": 0.6327710975133939
+      },
+      "per_class": {
+        "social": {
+          "precision": 0.7419354838709677,
+          "recall": 0.8518518518518519,
+          "f1": 0.7931034482758621,
+          "support": 27
+        },
+        "economic": {
+          "precision": 0.6666666666666666,
+          "recall": 0.6956521739130435,
+          "f1": 0.6808510638297872,
+          "support": 23
+        },
+        "political": {
+          "precision": 0.38461538461538464,
+          "recall": 0.45454545454545453,
+          "f1": 0.41666666666666663,
+          "support": 11
+        },
+        "historic": {
+          "precision": 0.7333333333333333,
+          "recall": 1.0,
+          "f1": 0.846153846153846,
+          "support": 33
+        },
+        "aesthetical": {
+          "precision": 0.7916666666666666,
+          "recall": 0.8260869565217391,
+          "f1": 0.8085106382978724,
+          "support": 23
+        },
+        "scientific": {
+          "precision": 0.5,
+          "recall": 0.6666666666666666,
+          "f1": 0.5714285714285715,
+          "support": 18
+        },
+        "age": {
+          "precision": 0.5,
+          "recall": 0.3333333333333333,
+          "f1": 0.4,
+          "support": 12
+        },
+        "ecological": {
+          "precision": 0.6666666666666666,
+          "recall": 0.46153846153846156,
+          "f1": 0.5454545454545455,
+          "support": 13
+        }
+      },
+      "classes_without_support": [],
+      "hamming_loss": 0.16776315789473684,
+      "jaccard_samples": 0.5687813283208021
+    },
+    "8_E_2014_CL": {
+      "examples": 102,
+      "micro": {
+        "precision": 0.6382978723404256,
+        "recall": 0.4669260700389105,
+        "f1": 0.5393258426966293
+      },
+      "macro": {
+        "precision": 0.6604217541717542,
+        "recall": 0.4669908156977122,
+        "f1": 0.5125996810986146
+      },
+      "per_class": {
+        "social": {
+          "precision": 0.6666666666666666,
+          "recall": 0.5769230769230769,
+          "f1": 0.6185567010309277,
+          "support": 52
+        },
+        "economic": {
+          "precision": 0.6923076923076923,
+          "recall": 0.6,
+          "f1": 0.6428571428571429,
+          "support": 15
+        },
+        "political": {
+          "precision": 0.3076923076923077,
+          "recall": 0.3076923076923077,
+          "f1": 0.3076923076923077,
+          "support": 13
+        },
+        "historic": {
+          "precision": 0.5370370370370371,
+          "recall": 0.8787878787878788,
+          "f1": 0.6666666666666667,
+          "support": 33
+        },
+        "aesthetical": {
+          "precision": 0.7692307692307693,
+          "recall": 0.2857142857142857,
+          "f1": 0.41666666666666663,
+          "support": 35
+        },
+        "scientific": {
+          "precision": 0.7142857142857143,
+          "recall": 0.42857142857142855,
+          "f1": 0.5357142857142858,
+          "support": 35
+        },
+        "age": {
+          "precision": 0.75,
+          "recall": 0.41379310344827586,
+          "f1": 0.5333333333333333,
+          "support": 29
+        },
+        "ecological": {
+          "precision": 0.8461538461538461,
+          "recall": 0.24444444444444444,
+          "f1": 0.37931034482758624,
+          "support": 45
+        }
+      },
+      "classes_without_support": [],
+      "hamming_loss": 0.2512254901960784,
+      "jaccard_samples": 0.38627450980392153
+    }
+  },
+  "invalid_answers": 0
+}

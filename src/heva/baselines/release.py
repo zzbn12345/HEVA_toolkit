@@ -12,6 +12,7 @@ from pathlib import Path
 
 from .corpus import LoadReport, T1Example, T2Example, load_t1_dataset, load_t2_dataset
 from .splits import PARTITIONS, split_examples
+from .training_io import recorded_path
 
 RELEASED_SPLIT_SEED = 13
 TASKS = {"t1": T1Example, "t2": T2Example}
@@ -61,7 +62,7 @@ def load_released_split(benchmark_dir: Path, task: str) -> tuple[dict[str, list]
     parts = {}
     for name in PARTITIONS:
         path = split_path(benchmark_dir, task, name)
-        report.files.append(str(path))
+        report.files.append(recorded_path(path))
         with path.open(encoding="utf-8") as lines:
             parts[name] = [_example_from_row(task, json.loads(line)) for line in lines if line.strip()]
     return parts, report
@@ -71,8 +72,12 @@ def load_released_split(benchmark_dir: Path, task: str) -> tuple[dict[str, list]
 
 
 def _read_published_split(results_dir: Path, task: str) -> dict[str, list[str]]:
-    """The one split shared by all published runs of a task."""
-    files = sorted((Path(results_dir) / task).glob("*/split.json"))
+    """The one split shared by all published encoder runs of a task.
+
+    These are the runs in ``<task>/<encoder>/seed<n>/``. The held-out runs in
+    ``<task>/held-out/`` use other splits and the LLM runs reuse this one, so neither is read.
+    """
+    files = sorted((Path(results_dir) / task).glob("*/seed*/split.json"))
     if not files:
         raise ReleaseError(f"No published {task} run with a split.json under {results_dir}.")
     splits = [json.loads(path.read_text(encoding="utf-8")) for path in files]

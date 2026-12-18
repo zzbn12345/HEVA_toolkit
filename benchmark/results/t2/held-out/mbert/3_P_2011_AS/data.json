@@ -1,0 +1,76 @@
+{
+  "load_report": {
+    "files": [
+      "data/heva/3_P_2011_AS/heva-annotations.json",
+      "data/heva/4_P_2011_RB_RF/heva-annotations.json",
+      "data/heva/5_P_2011_BM_YV/heva-annotations.json",
+      "data/atlasti_spans/2_A_2025_Mastermind.json"
+    ],
+    "skipped": {
+      "atlasti_spans_sentence_without_span": 4,
+      "atlasti_spans_punctuation_span": 3
+    },
+    "merged_duplicates": 56,
+    "conflicting_duplicates": 28,
+    "dropped_duplicate_spans": 30,
+    "overlapping_spans_flattened": 25,
+    "unknown_value_codes": {}
+  },
+  "split": {
+    "train": {
+      "examples": 465,
+      "without_values": 0,
+      "collections": {
+        "2_A_2025_Mastermind": 236,
+        "4_P_2011_RB_RF": 26,
+        "5_P_2011_BM_YV": 203
+      },
+      "values": {
+        "social": 119,
+        "aesthetical": 100,
+        "economic": 98,
+        "historic": 76,
+        "political": 34,
+        "scientific": 32,
+        "age": 27,
+        "ecological": 17
+      }
+    },
+    "validation": {
+      "examples": 49,
+      "without_values": 0,
+      "collections": {
+        "2_A_2025_Mastermind": 23,
+        "4_P_2011_RB_RF": 2,
+        "5_P_2011_BM_YV": 24
+      },
+      "values": {
+        "social": 13,
+        "aesthetical": 11,
+        "economic": 11,
+        "historic": 8,
+        "age": 3,
+        "political": 3,
+        "scientific": 3,
+        "ecological": 2
+      }
+    },
+    "test": {
+      "examples": 706,
+      "without_values": 0,
+      "collections": {
+        "3_P_2011_AS": 706
+      },
+      "values": {
+        "economic": 243,
+        "social": 202,
+        "political": 163,
+        "historic": 132,
+        "age": 67,
+        "ecological": 41,
+        "aesthetical": 38,
+        "scientific": 15
+      }
+    }
+  }
+}

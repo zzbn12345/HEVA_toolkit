@@ -67,6 +67,17 @@ def test_heva_csv_is_used_only_without_json(tmp_path: Path) -> None:
     assert len(t2) == PACKAGE_RECORDS
 
 
+def test_files_are_recorded_relative_to_the_working_directory(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    write_package_json(tmp_path / "data" / "heva" / "release-1")
+    monkeypatch.chdir(tmp_path)
+
+    _, report = load_t2_dataset(tmp_path / "data")
+
+    assert report.files == ["data/heva/release-1/heva-annotations.json"]
+
+
 def test_heva_example_order_ignores_the_package_document_order(tmp_path: Path) -> None:
     records = package_records()
     for index, record in enumerate(records):
@@ -390,3 +401,117 @@ def test_overlapping_duplicate_t2_spans_keep_the_first_copy() -> None:
     assert merged[0].tags == ("O", "B-age", "I-age", "B-economic")
     assert report.merged_duplicates == 2
     assert report.conflicting_duplicates == 1
+
+
+def _atlasti_span_record(sentence_id: int, document: str, value: str, extra: str | None = None) -> dict:
+    """One Atlas.ti span record; ``extra`` codes the same words with a second value."""
+    tokens = ["Het", "warenhuis", "is", "geliefd", "."]
+    entities = [{"start": 4, "end": 22, "text": "warenhuis is geliefd", "label": value}]
+    if extra:
+        entities.append({"start": 4, "end": 22, "text": "warenhuis is geliefd", "label": extra})
+    return {
+        "sentence_id": sentence_id,
+        "document": document,
+        "page": 1,
+        "sentence": " ".join(tokens),
+        "tokens": tokens,
+        "values": [value] + ([extra] if extra else []),
+        "entities": entities,
+        "ner_tags": ["O", f"B-{value}", f"I-{value}", f"I-{value}", "O"],
+    }
+
+
+def test_atlasti_span_files_feed_t2_only(tmp_path: Path) -> None:
+    import json
+
+    folder = tmp_path / "atlasti_spans"
+    folder.mkdir()
+    records = [
+        _atlasti_span_record(1, "Interview A.docx", "social", extra="historic"),
+        {**_atlasti_span_record(2, "Krant 1934.pdf", "Aesthetic"),
+         "tokens": ["Een", "fraai", "gebouw", "."],
+         "ner_tags": ["O", "B-Aesthetic", "I-Aesthetic", "O"]},
+    ]
+    (folder / "2_A_2025_Test.json").write_text(json.dumps(records), encoding="utf-8")
+
+    t1, _ = load_t1_dataset(tmp_path)
+    t2, report = load_t2_dataset(tmp_path)
+
+    assert t1 == []
+    assert [example.example_id for example in t2] == [
+        "atlasti_spans:2_A_2025_Test:1", "atlasti_spans:2_A_2025_Test:2"
+    ]
+    assert {example.collection for example in t2} == {"2_A_2025_Test"}
+    assert t2[0].document == "Interview A.docx"
+    assert t2[1].tags == ("O", "B-aesthetical", "I-aesthetical", "O")
+    # The historic code covers the same words as the social one and has no BIO span.
+    assert report.overlapping_spans_flattened == 1
+
+
+def test_atlasti_span_file_must_be_a_list(tmp_path: Path) -> None:
+    folder = tmp_path / "atlasti_spans"
+    folder.mkdir()
+    (folder / "bad.json").write_text('{"tokens": []}', encoding="utf-8")
+
+    with pytest.raises(ValueError, match="JSON list"):
+        load_t2_dataset(tmp_path)
+
+
+def test_dropped_duplicate_spans_are_counted() -> None:
+    from heva.baselines.corpus import T2Example, deduplicate_t2
+
+    tokens = ("the", "carved", "door")
+    first = T2Example("a", tokens, ("O", "B-age", "I-age"), "doc", "c")
+    second = T2Example("b", tokens, ("O", "B-social", "B-economic"), "doc", "c")
+    report = LoadReport()
+
+    deduplicate_t2([first, second], report)
+
+    assert report.conflicting_duplicates == 1
+    assert report.dropped_duplicate_spans == 2
+
+
+def test_leave_collection_out_tests_only_on_the_held_out_collection() -> None:
+    from heva.baselines.corpus import T1Example
+    from heva.baselines.splits import leave_collection_out
+
+    examples = [
+        T1Example(f"{collection}-{index}", f"text {collection} {index}",
+                  (VALUES[index % len(VALUES)],), "test", "doc", collection)
+        for collection in ("a", "b", "c")
+        for index in range(40)
+    ]
+
+    parts = leave_collection_out(examples, "b", seed=13)
+
+    assert {example.collection for example in parts["test"]} == {"b"}
+    assert len(parts["test"]) == 40
+    assert "b" not in {e.collection for e in parts["train"] + parts["validation"]}
+    assert {e.collection for e in parts["validation"]} == {"a", "c"}
+    assert 0 < len(parts["validation"]) < len(parts["train"])
+    assert parts == leave_collection_out(examples, "b", seed=13)
+    with pytest.raises(ValueError, match="No collection 'z'"):
+        leave_collection_out(examples, "z", seed=13)
+
+
+def test_atlasti_spillover_spans_are_removed(tmp_path: Path) -> None:
+    import json
+
+    folder = tmp_path / "atlasti_spans"
+    folder.mkdir()
+    spill = {**_atlasti_span_record(1, "Krant.pdf", "social"),
+             "tokens": ["Een", "zin", ".", "'"], "ner_tags": ["O", "O", "O", "B-social"]}
+    mixed = {**_atlasti_span_record(2, "Krant.pdf", "social"),
+             "tokens": ["Een", "plek", ".", "'"],
+             "ner_tags": ["O", "B-social", "O", "B-age"]}
+    nothing = {**_atlasti_span_record(3, "Boek.pdf", "scientific"),
+               "tokens": ["The", "alley", "."], "ner_tags": ["O", "O", "O"]}
+    (folder / "2_A_2025_Test.json").write_text(json.dumps([spill, mixed, nothing]),
+                                               encoding="utf-8")
+
+    t2, report = load_t2_dataset(tmp_path)
+
+    assert [example.example_id for example in t2] == ["atlasti_spans:2_A_2025_Test:2"]
+    assert t2[0].tags == ("O", "B-social", "O", "O")
+    assert report.skipped == {"atlasti_spans_punctuation_span": 2,
+                              "atlasti_spans_sentence_without_span": 2}
